@@ -1,0 +1,221 @@
+{
+ "Electrolux": {
+  "dockets": [
+   75075920
+  ],
+  "line": "Whirlpool is suing over a Frigidaire microwave, with two patents granted only weeks earlier.",
+  "what": "Whirlpool says the Frigidaire GMOS1266AF, a low-profile microwave with a built-in hood, infringes three patents. [[It names Midea as the manufacturer and asks for damages and an injunction|https://www.courtlistener.com/docket/75075920/1/whirlpool-corp-v-electrolux-consumer-products-inc/]]. The same Electrolux company is also a respondent in [[a US trade commission case on the same product type|https://www.federalregister.gov/documents/2025/12/22/2025-23516/certain-low-profile-microwave-hood-combination-products-notice-of-institution-of-investigation]].",
+  "why_now": "Two of the three patents were granted on [[October 13 and November 3, 2026|https://www.courtlistener.com/docket/75075920/1/whirlpool-corp-v-electrolux-consumer-products-inc/]]. A new US patent can be challenged in post-grant review, but only [[within nine months of grant|https://www.law.cornell.edu/uscode/text/35/321]]. That puts the outer dates at July 13 and August 3, 2027. Counsel must confirm that these patents qualify.",
+  "role": "Head of Patents, Electrolux Group (Stockholm)",
+  "email": [
+   "Subject: Prior art for Whirlpool's '837 and '131 patents",
+   "Whirlpool's Delaware complaint of November 5 rests on three microwave-hood patents, and two of them were granted only weeks before the filing.",
+   "If post-grant review is open to you, the window for those two closes next summer, so the prior art search has to come early.",
+   "Stilta's agents read technical drawings together with the claims and link every finding to its source, so your team can check each one.",
+   "Would you give us claim 1 of the '837 patent as a test, and tell us up front what a useful result would have to show?"
+  ],
+  "prove": [
+   "Finds at least one reference on claim 1 of the '837 patent that Electrolux's own team rates as worth charting and did not already have.",
+   "Every cited passage or figure opens at the right place in the source.",
+   "Reaches a chart the team would work from faster than its current search process, measured on the same claim."
+  ],
+  "test": "Claim 1 of the '837 patent turns on where parts sit: the fans and cooking components beside the cavity, above the air filter and below the vents. That is a question for drawings and old product manuals more than for keywords.",
+  "objection": "“Outside counsel and Midea already run the search.” Then the test is cheap: same claim, blind comparison, and Electrolux owns the result whatever Midea decides.",
+  "ask_first": "Did [[Whirlpool's 2025 New Jersey suit|https://ipverse.greyb.com/litigations/whirlpool-corporation-v-electrolux-professional-ab--2-25-cv-17664]] already start the one-year review clock for the older '118 patent?"
+ },
+ "LEGO": {
+  "dockets": [
+   75555817
+  ],
+  "line": "LEGO went to court itself to clear SMART Play, and has not yet argued that the patents are invalid.",
+  "what": "May Patents sued LEGO in Texas on September 15 over the SMART Brick and dropped the case on December 14, before serving it. [[One week later LEGO filed its own suit in Massachusetts|https://www.courtlistener.com/docket/75555817/1/lego-systems-inc-v-may-patents-ltd/]], asking the court to declare that SMART Play does not infringe three patents. LEGO is the plaintiff here, not the defendant.",
+  "why_now": "The argument LEGO spells out is that the brick has lights but no display. [[The complaint does not challenge validity|https://www.courtlistener.com/docket/75555817/1/lego-systems-inc-v-may-patents-ltd/]]. That matters, because [[a company that first sues over validity loses the right to inter partes review|https://www.law.cornell.edu/uscode/text/35/315]]. On the face of the complaint that route is still open, so a strong prior art search has real value now. Counsel must confirm.",
+  "role": "Head of Patents or Senior IP Counsel, LEGO Group (Billund)",
+  "email": [
+   "Subject: A second line of defence for SMART Play",
+   "Your December 21 complaint argues that the SMART Brick has no display, and it leaves validity for later.",
+   "If the court reads “display” more broadly than you do, prior art becomes the next line of defence, and May Patents asserts three related patents with the same title.",
+   "Stilta's agents search patents, papers and archived product pages for motion-activated toys and devices, and every finding is cited to its source.",
+   "Could we run claim 1 of the '002 patent as a test, against criteria your team sets before we start?"
+  ],
+  "prove": [
+   "Finds pre-priority products or documents showing a motion sensor that triggers a display, mapped to each element of claim 1 of the '002 patent.",
+   "Shows clearly which elements are missing, instead of overstating a match.",
+   "LEGO's patent team can verify every citation without redoing the search."
+  ],
+  "test": "All three patents share the title “Device for Displaying in Response to a Sensed Motion”. The best evidence may be an old toy, not an old patent, which makes this a good test of searching beyond patent databases.",
+  "objection": "“Our non-infringement case is strong.” It may be. The question is what it costs to have no second argument if claim construction goes the other way.",
+  "ask_first": "Has the team already run an invalidity search since the February 2026 letter from May Patents, and what was missing?"
+ },
+ "Alvotech": {
+  "dockets": [
+   74734873,
+   73509261
+  ],
+  "line": "Two originators, two courts and twenty patents against one Icelandic biosimilar maker.",
+  "what": "Takeda sued over AVT16, a proposed biosimilar of Entyvio, [[on six patents|https://www.courtlistener.com/docket/74734873/1/takeda-pharmaceuticals-usa-inc-v-alvotech-hf/]]. Janssen had already sued over AVT05, a proposed biosimilar of Simponi, [[on fourteen patents|https://www.courtlistener.com/docket/73509261/1/janssen-biotech-inc-v-alvotech-hf/]].",
+  "why_now": "The two cases need different evidence at the same time: dosing regimens for Takeda, manufacturing methods for Janssen. In London, other biosimilar makers are attacking Takeda's European dosing patents, [[with a trial scheduled for April 2027|https://www.pearceip.law/2026/07/31/fresenius-kabi-advanz-accord-samsung-bioepis-in-london-court-with-takeda-millennium-over-vedolizumab-biosimilars/]]. Arguments and prior art from that case could be relevant to Alvotech.",
+  "role": "General Counsel or Head of IP, Alvotech (Reykjavik)",
+  "email": [
+   "Subject: Six Takeda patents and fourteen from Janssen",
+   "Alvotech is defending AVT16 against Takeda and AVT05 against Janssen, with twenty patents asserted across two US courts.",
+   "The Takeda patents centre on dosing, where the best prior art often sits in trial records and papers and not in patents.",
+   "Stilta searches scientific publications and FDA records alongside patents, and cites every finding to its source.",
+   "Would one claim from the '579 patent be a fair test, judged against what your counsel has already found?"
+  ],
+  "prove": [
+   "Finds the key references Alvotech's counsel already knows, without being told what they are.",
+   "Adds at least one credible reference on dosing that is new to them.",
+   "Passes security review before any confidential product or process data is used. The test can run on public documents only."
+  ],
+  "test": "Start with one Takeda dosing claim. It can be tested on public literature, and counsel's own results give a fair answer key.",
+  "objection": "“Our litigators handle prior art.” Keep them in charge. The test measures whether they get a better starting point across twenty patents.",
+  "ask_first": "Who carries the search budget: Alvotech, its partner Teva or outside counsel?"
+ },
+ "Stryker": {
+  "dockets": [
+   75457862,
+   75491579
+  ],
+  "line": "Two orthopaedic patent disputes escalated in the same week.",
+  "what": "On December 8 Stryker sued Treace to [[correct who is named as inventor on nine bunion-surgery patents|https://www.courtlistener.com/docket/75457862/1/stryker-corporation-v-treace-medical-concepts-inc/]] that Treace is already asserting against it. Two days later [[Syntorr sued Stryker over five suture patents|https://www.courtlistener.com/docket/75491579/1/syntorr-inc-v-stryker-corporation/]].",
+  "why_now": "Syntorr accuses named products, [[Iconix Knotless and ProCinch|https://www.courtlistener.com/docket/75491579/1/syntorr-inc-v-stryker-corporation/]], so the scope is clear from day one. Its patents describe how a suture's thickness changes along its length, which can be tested against older sutures and drawings.",
+  "role": "VP or Chief IP Counsel, Orthopaedics",
+  "email": [
+   "Subject: Syntorr's five suture patents",
+   "Syntorr filed on December 10 against Iconix Knotless and ProCinch, two days after your own filing against Treace.",
+   "All five Syntorr patents concern sutures that vary in thickness.",
+   "Stilta reads medical device drawings alongside the text and cites each finding to its source.",
+   "Could we test claim 1 of the '635 patent against criteria your team sets first?"
+  ],
+  "prove": [
+   "Finds earlier variable-thickness sutures, mapped to claim 1 of the '635 patent.",
+   "Reads drawings correctly, as judged by Stryker's own engineers."
+  ]
+ },
+ "BMW": {
+  "dockets": [
+   75274710
+  ],
+  "line": "Panasonic is suing over battery cells in the iX3, and Bosch is a co-defendant.",
+  "what": "Panasonic Energy says cells made by EVE Energy infringe six patents, and [[names BMW for the iX3 50 xDrive|https://www.courtlistener.com/docket/75274710/1/panasonic-energy-co-ltd-v-eve-energy-co-ltd/]]. It also names Bosch and several power tool makers.",
+  "why_now": "Panasonic filed [[a parallel trade commission complaint|https://www.courtlistener.com/docket/75274710/1/panasonic-energy-co-ltd-v-eve-energy-co-ltd/]] at the same time. BMW did not make the cell, so it has to form its own view of patents on a supplier's technology, and quickly.",
+  "role": "Head of Patents, Battery and Electric Drive",
+  "email": [
+   "Subject: Panasonic's six battery patents and the iX3",
+   "Panasonic's December 1 complaint names the iX3 50 xDrive because of the EVE cells inside it.",
+   "You may want an independent view of the six patents before relying on the supplier's.",
+   "Stilta's agents compare claims with technical documentation and prior art, and cite every finding.",
+   "Would one of the six patents be a fair test?"
+  ],
+  "prove": [
+   "Gives BMW a view of one patent that does not depend on EVE.",
+   "Holds up when BMW's battery engineers check it."
+  ]
+ },
+ "Volvo Group": {
+  "dockets": [
+   72533571
+  ],
+  "line": "One suit, four unrelated technologies.",
+  "what": "Longhorn Automotive asserts four patents against Volvo and Mack trucks and Prevost and Nova buses. [[They cover lenses, measurement systems, fuel injection and GPS data|https://www.courtlistener.com/docket/72533571/1/longhorn-automotive-group-llc-v-volvo-group-north-america-llc/]].",
+  "why_now": "The case was filed in March, so it is one of the two oldest matters on the list. It ranks high on breadth: four fields normally mean four searches. The first question is how far the search has come.",
+  "role": "Head of Patents, Volvo Group IP (Gothenburg)",
+  "email": [
+   "Subject: Longhorn's four patents",
+   "Longhorn's case spans headlamp lenses, control systems, fuel injection and GPS data.",
+   "That is four separate searches for one team.",
+   "Stilta covers mechanics, electronics and software in the same system, with every finding cited to its source.",
+   "Is there one of the four where you would still want a stronger reference?"
+  ],
+  "prove": [
+   "Performs equally well on one mechanical and one software patent.",
+   "Adds something to work that has been under way since March."
+  ]
+ },
+ "T-Mobile US": {
+  "dockets": [
+   75281736,
+   75282047
+  ],
+  "line": "Ten patents in two suits on the same day, from a well-known wireless professor.",
+  "what": "Massively Broadband filed one case on [[home internet gateways and antennas|https://www.courtlistener.com/docket/75281736/1/massively-broadband-llc-v-t-mobile-usa-inc/]] and one on [[the network coverage map|https://www.courtlistener.com/docket/75282047/1/massively-broadband-llc-v-t-mobile-usa-inc/]].",
+  "why_now": "The inventor [[offered the coverage-map patents to T-Mobile in February 2023|https://www.courtlistener.com/docket/75282047/1/massively-broadband-llc-v-t-mobile-usa-inc/]]. The complaint says T-Mobile has no licence. The same plaintiff has also sued other companies in this data set, so T-Mobile is probably not alone in needing this search.",
+  "role": "Senior Corporate Counsel, IP Litigation",
+  "email": [
+   "Subject: Massively Broadband's ten patents",
+   "Massively Broadband filed two cases against T-Mobile on December 1, with ten patents between them.",
+   "Several go back to filings from 2003 to 2008, so the relevant prior art is old and partly offline.",
+   "Stilta searches archived product pages and technical documentation as well as patents, and cites every finding.",
+   "Could we test one claim from the coverage-map patents?"
+  ],
+  "prove": [
+   "Finds coverage-mapping or crowdsourcing systems from before September 2007.",
+   "Handles ten patents in one project without losing traceability."
+  ]
+ },
+ "GSK": {
+  "dockets": [
+   75165556
+  ],
+  "line": "Sued one week after its new lung cancer drug was approved.",
+  "what": "Bluefin says Nelkarmi infringes two patents. GSK got the drug through [[its $10.6 billion purchase of Nuvalent, completed in July|https://www.courtlistener.com/docket/75165556/1/bluefin-biomedicine-ip-llc-v-nuvalent-inc/]].",
+  "why_now": "The FDA approved the drug [[on November 17|https://www.courtlistener.com/docket/75165556/1/bluefin-biomedicine-ip-llc-v-nuvalent-inc/]] and the suit came on November 24. The case came with the acquired product, which also opens a second conversation: patent review before the next acquisition.",
+  "role": "VP, Global Patents, Oncology",
+  "email": [
+   "Subject: Bluefin's two patents on ALK inhibitors",
+   "Bluefin filed one week after Nelkarmi was approved, on two patents.",
+   "A fresh, independent look at the prior art may be useful at this stage.",
+   "Stilta searches small molecules, scientific papers and FDA records, and cites every finding to its source.",
+   "Would you test it on one claim from the '279 patent?"
+  ],
+  "prove": [
+   "Finds the references GSK's own team already knows, unprompted, and adds to them.",
+   "Meets GSK's security requirements for unpublished data."
+  ]
+ },
+ "Nokia": {
+  "dockets": [
+   72490288
+  ],
+  "line": "Eight older network patents against core router and optical products.",
+  "what": "High IQ Networks asserts eight patents [[that originate from Orckit and Corrigent|https://www.courtlistener.com/docket/72490288/1/high-iq-networks-llc-v-nokia-corporation/]] against products including the 7750 SR router.",
+  "why_now": "Nokia had two separate opponents in this period. The case is nine months old, so this is a slower opportunity. It makes the list because eight patents of this age call for a wide search of old network documentation.",
+  "role": "Head of Patent Litigation (Espoo)",
+  "email": [
+   "Subject: High IQ's eight network patents",
+   "High IQ asserts eight Orckit and Corrigent patents against the 7750 SR and other products.",
+   "For patents of that age, old standards drafts and product manuals can matter more than patent databases.",
+   "Stilta maps claims to standards releases and technical documentation, with every finding cited.",
+   "Is there a claim where your current references are still thin?"
+  ],
+  "prove": [
+   "Finds relevant standards documents or manuals that Nokia's team has not already cited.",
+   "Is worth switching to in the middle of a case."
+  ]
+ },
+ "Polar Electro": {
+  "dockets": [
+   73361337
+  ],
+  "line": "Five smartwatch patents, and the plaintiff says Polar discussed two of them back in 2015.",
+  "what": "Slyde Analytics sued Polar in Texas over [[five patents on watch power modes, touch screens, stride analysis and performance monitoring|https://www.courtlistener.com/docket/73361337/1/slyde-analytics-llc-v-polar-electro-oy/]]. It says it distributes the fitness software of Myotest SA in the US. It also claims that Myotest and Polar held licensing talks around 2015 that covered the '018 and '134 patents.",
+  "why_now": "A company that wants to challenge the patents in inter partes review must file [[within one year of being served|https://www.law.cornell.edu/uscode/text/35/315]]. The case was filed on May 19, 2026, so that window closes in May 2027 at the earliest. The date of service is not known. Counsel must confirm.",
+  "role": "Head of Legal or IPR (Kempele)",
+  "email": [
+   "Subject: Slyde's five patents and the review window",
+   "Slyde's May 19 complaint asserts five patents, from watch power modes to stride analysis, and says Polar has known two of them since talks with Myotest.",
+   "If inter partes review is an option for you, the one-year window from service may close as early as next May.",
+   "Stilta's agents search sports science papers, old product manuals and patents together, and link every finding to its source.",
+   "Would claim 1 of the '018 stride patent be a fair test, against criteria your team sets first?"
+  ],
+  "prove": [
+   "Finds at least one paper or product from before the '018 patent's priority date that measures stride with an accelerometer.",
+   "Maps it to claim 1 element by element and shows clearly what is missing.",
+   "Polar's own engineers agree that the reference is relevant."
+  ],
+  "test": "Claim 1 of the '018 patent. Stride analysis with accelerometers is a research field, so the best evidence may be in sports science papers and not in patents.",
+  "objection": "“We know this field better than any tool.” That makes Polar's engineers the right judges: they can score the result quickly against what they already know.",
+  "ask_first": "When was Polar served, and has a prior art search been done on all five patents or only some of them?"
+ }
+}

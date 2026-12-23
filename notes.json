@@ -1,0 +1,20 @@
+{
+ "intro": "These companies have a patent dispute in a US court today. Each one comes with a person to contact, the company facts, the case and a first email.",
+ "weights": {
+  "stakes": "How serious the case is: a competitor or a declaratory action, more patents and a longer complaint score higher.",
+  "region": "Nordic companies first, then Europe, then the US.",
+  "freshness": "Newer cases score higher. A case that is a year old gives nothing.",
+  "size_patents": "Headcount and patent count.",
+  "repeat": "Separate disputes, counted by plaintiff.",
+  "fit": "The company is accused, the case is open and it is still early.",
+  "in_house_ip": "A source shows an in-house IP team."
+ },
+ "selection": "The top ten must also pass a minimum for dispute weight and hold at most six Nordic, three other European and two US companies. Light cases, often one patent and a few pages, stay further down even when the company is large.",
+ "limits": [
+  "US courts only. Disputes in the UPC and in national European courts are not here.",
+  "CourtListener does not hold every US case, and complaints marked “not read yet” give no points for dispute weight until they are read.",
+  "Nordic companies were searched twelve months back and all others thirty days back, so repeat disputes outside the Nordics are undercounted.",
+  "Names, titles and numbers come from public pages and can be out of date. Anything not found is marked unknown. Email addresses are only shown when a source publishes them, never guessed.",
+  "“Why now” and the test plans are interpretation, not legal advice."
+ ]
+}

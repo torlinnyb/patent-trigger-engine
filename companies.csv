@@ -1,0 +1,412 @@
+company,aliases,country,region,search_12_months,wikipedia
+Ericsson,Ericsson,SE,nordic,yes,Ericsson
+Volvo Group,AB Volvo;Volvo Group;Volvo Trucks;Volvo Technology;Mack Trucks;Volvo Construction Equipment;Volvo Penta,SE,nordic,yes,Volvo
+Volvo Cars,Volvo Car;Volvo Cars,SE,nordic,yes,
+Polestar,Polestar Automotive;Polestar Performance,SE,nordic,yes,
+Scania,Scania,SE,nordic,yes,
+Electrolux,Electrolux,SE,nordic,yes,Electrolux
+Husqvarna,Husqvarna,SE,nordic,yes,
+Atlas Copco,Atlas Copco;Chicago Pneumatic;Edwards Vacuum,SE,nordic,yes,
+Epiroc,Epiroc,SE,nordic,yes,
+Sandvik,Sandvik,SE,nordic,yes,
+SKF,SKF USA;AB SKF;Aktiebolaget SKF,SE,nordic,yes,
+ASSA ABLOY,ASSA ABLOY;HID Global,SE,nordic,yes,Assa Abloy
+Getinge,Getinge;Maquet;Atrium Medical;Datascope,SE,nordic,yes,
+Arjo,Arjo AB;Arjo Inc;ArjoHuntleigh,SE,nordic,yes,
+Elekta,Elekta,SE,nordic,yes,
+Essity,Essity;BSN Medical,SE,nordic,yes,
+Hexagon,Hexagon AB;Leica Geosystems;Hexagon Manufacturing Intelligence;Intergraph,SE,nordic,yes,
+Axis Communications,Axis Communications,SE,nordic,yes,Axis Communications
+Autoliv,Autoliv,SE,nordic,yes,
+Alfa Laval,Alfa Laval,SE,nordic,yes,
+Saab,Saab AB;Saab Inc,SE,nordic,yes,
+Thule,Thule Inc;Thule Group;Thule Sweden,SE,nordic,yes,
+Trelleborg,Trelleborg,SE,nordic,yes,
+NIBE,NIBE Industrier;NIBE AB,SE,nordic,yes,
+Tobii,Tobii,SE,nordic,yes,
+IKEA,IKEA,SE,nordic,yes,IKEA
+H&M,H&M Hennes;Hennes & Mauritz,SE,nordic,yes,
+Spotify,Spotify,SE,nordic,yes,
+Klarna,Klarna,SE,nordic,yes,
+Sinch,Sinch AB;Sinch America;Sinch US,SE,nordic,yes,Sinch (company)
+Truecaller,Truecaller;True Software Scandinavia,SE,nordic,yes,
+Evolution,Evolution Gaming;Evolution AB;Evolution Malta,SE,nordic,yes,
+Mölnlycke,Molnlycke,SE,nordic,yes,
+Sobi,Swedish Orphan Biovitrum;Sobi Inc,SE,nordic,yes,
+Camurus,Camurus,SE,nordic,yes,
+BioGaia,BioGaia,SE,nordic,yes,
+Swedish Match,Swedish Match,SE,nordic,yes,
+Dometic,Dometic,SE,nordic,yes,
+Munters,Munters,SE,nordic,yes,
+Haldex,Haldex,SE,nordic,yes,
+Gunnebo,Gunnebo,SE,nordic,yes,
+Vitrolife,Vitrolife,SE,nordic,yes,
+Fingerprint Cards,Fingerprint Cards,SE,nordic,yes,
+Mycronic,Mycronic,SE,nordic,yes,
+Oatly,Oatly,SE,nordic,yes,
+Embracer,Embracer Group,SE,nordic,yes,
+Lindab,Lindab,SE,nordic,yes,
+Systemair,Systemair,SE,nordic,yes,
+CellaVision,CellaVision,SE,nordic,yes,
+Biotage,Biotage,SE,nordic,yes,
+SSAB,SSAB,SE,nordic,yes,
+Tetra Pak,Tetra Pak;Tetra Laval,SE,nordic,yes,
+BabyBjörn,BabyBjorn,SE,nordic,yes,
+Perstorp,Perstorp,SE,nordic,yes,
+Voi,Voi Technology,SE,nordic,yes,
+Novo Nordisk,Novo Nordisk,DK,nordic,yes,
+Novonesis,Novonesis;Novozymes;Chr. Hansen,DK,nordic,yes,
+Vestas,Vestas,DK,nordic,yes,
+LEGO,Lego System;Lego Systems;Lego A/S,DK,nordic,yes,The Lego Group
+Coloplast,Coloplast,DK,nordic,yes,
+Demant,Demant A/S;Demant Inc;Oticon,DK,nordic,yes,
+GN Store Nord,GN Audio;GN Hearing;GN Store Nord;SteelSeries;ReSound,DK,nordic,yes,
+WS Audiology,WS Audiology;Widex;Sivantos,DK,nordic,yes,
+Lundbeck,Lundbeck,DK,nordic,yes,
+Genmab,Genmab,DK,nordic,yes,
+Danfoss,Danfoss,DK,nordic,yes,
+Grundfos,Grundfos,DK,nordic,yes,
+Rockwool,Rockwool,DK,nordic,yes,
+Ørsted,Orsted,DK,nordic,yes,
+Pandora,Pandora Jewelry;Pandora A/S,DK,nordic,yes,
+ECCO,ECCO Sko;ECCO USA,DK,nordic,yes,
+Bang & Olufsen,Bang & Olufsen,DK,nordic,yes,
+Ambu,Ambu A/S;Ambu Inc,DK,nordic,yes,
+LEO Pharma,LEO Pharma,DK,nordic,yes,
+Maersk,Maersk,DK,nordic,yes,
+FLSmidth,FLSmidth,DK,nordic,yes,
+VELUX,VELUX,DK,nordic,yes,
+Bavarian Nordic,Bavarian Nordic,DK,nordic,yes,
+ALK-Abelló,ALK-Abello,DK,nordic,yes,
+Zealand Pharma,Zealand Pharma,DK,nordic,yes,
+Ascendis Pharma,Ascendis Pharma,DK,nordic,yes,
+Nilfisk,Nilfisk,DK,nordic,yes,
+Universal Robots,Universal Robots,DK,nordic,yes,
+Topsoe,Topsoe,DK,nordic,yes,
+Trustpilot,Trustpilot,DK,nordic,yes,
+3Shape,3Shape,DK,nordic,yes,
+Nokia,Nokia,FI,nordic,yes,Nokia
+KONE,Kone Inc;Kone Corporation;Kone Oyj,FI,nordic,yes,
+Wärtsilä,Wartsila,FI,nordic,yes,
+Valmet,Valmet,FI,nordic,yes,
+Metso,Metso,FI,nordic,yes,
+Neste,Neste Oyj;Neste US;Neste Corporation,FI,nordic,yes,
+UPM,UPM-Kymmene;UPM Raflatac,FI,nordic,yes,
+Stora Enso,Stora Enso,FI,nordic,yes,
+Orion,Orion Oyj;Orion Pharma,FI,nordic,yes,
+Polar Electro,Polar Electro,FI,nordic,yes,Polar Electro
+Suunto,Suunto,FI,nordic,yes,
+Amer Sports,Amer Sports;Salomon;Wilson Sporting Goods;Arc'teryx,FI,nordic,yes,
+Fiskars,Fiskars,FI,nordic,yes,
+Oura,Oura Health;Ouraring,FI,nordic,yes,Oura Health
+Supercell,Supercell,FI,nordic,yes,
+Rovio,Rovio,FI,nordic,yes,
+Outokumpu,Outokumpu,FI,nordic,yes,
+Konecranes,Konecranes,FI,nordic,yes,
+Hiab,Hiab;Cargotec;Kalmar USA;Kalmar Solutions,FI,nordic,yes,
+Vaisala,Vaisala,FI,nordic,yes,
+Huhtamaki,Huhtamaki,FI,nordic,yes,
+HMD Global,HMD Global,FI,nordic,yes,HMD Global
+Planmeca,Planmeca,FI,nordic,yes,
+Equinor,Equinor,NO,nordic,yes,
+Yara,Yara International;Yara North America,NO,nordic,yes,
+Kongsberg,Kongsberg,NO,nordic,yes,
+Norsk Hydro,Norsk Hydro;Hydro Extrusion,NO,nordic,yes,
+Nordic Semiconductor,Nordic Semiconductor,NO,nordic,yes,
+Opera,Opera Norway;Opera Limited;Opera Software,NO,nordic,yes,
+TOMRA,TOMRA,NO,nordic,yes,
+Jotun,Jotun,NO,nordic,yes,
+Elkem,Elkem,NO,nordic,yes,
+AutoStore,AutoStore,NO,nordic,yes,
+Nel,Nel ASA;Nel Hydrogen,NO,nordic,yes,
+reMarkable,reMarkable AS;reMarkable Inc,NO,nordic,yes,
+Aker,Aker Solutions;Aker BP;Aker BioMarine,NO,nordic,yes,
+Embla Medical (Össur),Ossur;Embla Medical,IS,nordic,yes,
+Alvotech,Alvotech,IS,nordic,yes,Alvotech
+Marel,Marel,IS,nordic,yes,
+Siemens,Siemens;Siemens Healthineers,DE,europe,no,
+BMW,BMW;Bayerische Motoren Werke,DE,europe,no,BMW
+Mercedes-Benz,Mercedes-Benz;Daimler Truck,DE,europe,no,
+Volkswagen,Volkswagen;Audi;Porsche,DE,europe,no,
+Bosch,Bosch;BSH Home,DE,europe,no,Bosch (company)
+Bayer,Bayer,DE,europe,no,
+BASF,BASF,DE,europe,no,
+SAP,SAP;SAP America;SAP SE,DE,europe,no,
+Infineon,Infineon,DE,europe,no,
+Continental,Continental;Continental Automotive;Continental Tire,DE,europe,no,
+ZF Friedrichshafen,ZF Friedrichshafen;ZF Active;ZF North America,DE,europe,no,
+Adidas,Adidas,DE,europe,no,
+Puma,Puma;Puma SE;Puma North America,DE,europe,no,
+Henkel,Henkel,DE,europe,no,
+Fresenius,Fresenius,DE,europe,no,
+B. Braun,B. Braun,DE,europe,no,
+BioNTech,BioNTech,DE,europe,no,
+Merck KGaA,Merck KGaA;EMD Serono;MilliporeSigma,DE,europe,no,
+Deutsche Telekom,Deutsche Telekom,DE,europe,no,
+T-Mobile US,T-Mobile,US,us,no,T-Mobile US
+Stihl,Stihl,DE,europe,no,
+Karcher,Karcher;Kärcher,DE,europe,no,
+Zeiss,Zeiss,DE,europe,no,
+Miele,Miele,DE,europe,no,
+Lufthansa,Lufthansa,DE,europe,no,
+Kinexon,Kinexon,DE,europe,no,Kinexon
+Philips,Philips,NL,europe,no,
+Signify,Signify,NL,europe,no,
+ASML,ASML,NL,europe,no,
+NXP,NXP;NXP Semiconductors;NXP USA,NL,europe,no,
+TomTom,TomTom,NL,europe,no,
+Booking.com,Booking.com;Booking Holdings,NL,europe,no,
+Adyen,Adyen,NL,europe,no,
+Stellantis,Stellantis;FCA US,NL,europe,no,
+Nestle,Nestle;Nestlé;Nespresso,CH,europe,no,
+Novartis,Novartis,CH,europe,no,
+Sandoz,Sandoz,CH,europe,no,
+Roche,Roche;Hoffmann-La Roche;Genentech,CH,europe,no,
+ABB,ABB;ABB Inc;ABB Ltd,CH,europe,no,
+Logitech,Logitech,CH,europe,no,
+Garmin,Garmin,US,us,no,
+Alcon,Alcon,CH,europe,no,
+STMicroelectronics,STMicroelectronics,CH,europe,no,
+Sonova,Sonova;Phonak;Advanced Bionics,CH,europe,no,
+Straumann,Straumann,CH,europe,no,
+Schindler,Schindler,CH,europe,no,
+TE Connectivity,TE Connectivity,US,us,no,
+On Holding,On Holding;On Inc,CH,europe,no,
+Schneider Electric,Schneider Electric,FR,europe,no,
+Sanofi,Sanofi,FR,europe,no,
+L'Oreal,L'Oreal,FR,europe,no,
+Michelin,Michelin,FR,europe,no,
+Valeo,Valeo,FR,europe,no,
+Thales,Thales,FR,europe,no,
+Alstom,Alstom,FR,europe,no,
+Airbus,Airbus,FR,europe,no,Airbus
+Renault,Renault,FR,europe,no,
+Ubisoft,Ubisoft,FR,europe,no,
+Decathlon,Decathlon,FR,europe,no,
+Orange,Orange;Orange SA,FR,europe,no,
+EssilorLuxottica,EssilorLuxottica;Luxottica;Essilor,FR,europe,no,
+AstraZeneca,AstraZeneca,GB,europe,no,
+GSK,GSK;GlaxoSmithKline,GB,europe,no,GSK plc
+Dyson,Dyson,GB,europe,no,
+Smith & Nephew,Smith & Nephew,GB,europe,no,
+Unilever,Unilever,GB,europe,no,
+Reckitt,Reckitt,GB,europe,no,
+BP,BP;BP America;BP p.l.c.,GB,europe,no,
+Shell,Shell;Shell USA;Shell Oil,GB,europe,no,
+Vodafone,Vodafone,GB,europe,no,
+HSBC,HSBC,GB,europe,no,
+Arm,Arm;Arm Ltd;Arm Holdings;Arm Inc,GB,europe,no,
+British American Tobacco,British American Tobacco;R.J. Reynolds,GB,europe,no,
+JCB,JCB;J.C. Bamford,GB,europe,no,
+Ocado,Ocado,GB,europe,no,
+Barclays,Barclays,GB,europe,no,
+Medtronic,Medtronic,US,us,no,Medtronic
+Trane,Trane,US,us,no,Trane
+Eaton,Eaton,US,us,no,
+Johnson Controls,Johnson Controls,US,us,no,
+Ferrari,Ferrari,IT,europe,no,
+Prysmian,Prysmian,IT,europe,no,
+Pirelli,Pirelli,IT,europe,no,
+Grifols,Grifols,ES,europe,no,
+Inditex,Inditex;Zara USA,ES,europe,no,
+Banco Santander,Banco Santander;Santander Bank,ES,europe,no,
+Telefonica,Telefonica,ES,europe,no,
+UCB,UCB;UCB Inc;UCB Biopharma,BE,europe,no,
+Solvay,Solvay,BE,europe,no,
+Red Bull,Red Bull,AT,europe,no,
+ams-OSRAM,ams-OSRAM;ams OSRAM;Osram,AT,europe,no,
+KTM,KTM,AT,europe,no,
+Apple,Apple;Apple Inc,US,us,no,Apple Inc.
+Google,Google,US,us,no,Google
+Amazon,Amazon;Amazon.com;Amazon Web Services,US,us,no,Amazon (company)
+Microsoft,Microsoft,US,us,no,Microsoft
+Meta Platforms,Meta Platforms,US,us,no,
+Intel,Intel;Intel Corporation,US,us,no,
+AMD,AMD;Advanced Micro Devices,US,us,no,
+NVIDIA,NVIDIA,US,us,no,
+Qualcomm,Qualcomm,US,us,no,
+Broadcom,Broadcom,US,us,no,Broadcom
+Cisco,Cisco,US,us,no,Cisco
+Dell,Dell,US,us,no,
+HP,HP;HP Inc;Hewlett Packard Enterprise,US,us,no,HP Inc.
+IBM,IBM;International Business Machines,US,us,no,
+Oracle,Oracle,US,us,no,
+Salesforce,Salesforce,US,us,no,
+AT&T,AT&T,US,us,no,AT&T
+Verizon,Verizon,US,us,no,Verizon
+Comcast,Comcast,US,us,no,
+Charter Communications,Charter Communications,US,us,no,
+Netflix,Netflix,US,us,no,
+Disney,Disney,US,us,no,
+Tesla,Tesla,US,us,no,
+Ford Motor,Ford Motor,US,us,no,
+General Motors,General Motors,US,us,no,
+Boeing,Boeing,US,us,no,
+Lockheed Martin,Lockheed Martin,US,us,no,
+Honeywell,Honeywell,US,us,no,
+3M,3M;3M Company,US,us,no,
+General Electric,General Electric;GE Healthcare;GE Vernova,US,us,no,
+Caterpillar,Caterpillar,US,us,no,
+Deere,Deere,US,us,no,
+Whirlpool,Whirlpool,US,us,no,
+Johnson & Johnson,Johnson & Johnson;Ethicon;Janssen,US,us,no,
+Pfizer,Pfizer,US,us,no,
+Merck,Merck;Merck Sharp,US,us,no,
+Eli Lilly,Eli Lilly,US,us,no,
+AbbVie,AbbVie,US,us,no,
+Abbott,Abbott,US,us,no,
+Amgen,Amgen,US,us,no,
+Moderna,Moderna,US,us,no,
+Gilead,Gilead,US,us,no,
+Boston Scientific,Boston Scientific,US,us,no,
+Stryker,Stryker,US,us,no,Stryker Corporation
+Edwards Lifesciences,Edwards Lifesciences,US,us,no,
+Intuitive Surgical,Intuitive Surgical,US,us,no,
+Insulet,Insulet,US,us,no,
+Dexcom,Dexcom,US,us,no,
+Baxter,Baxter;Baxter Healthcare,US,us,no,
+Becton Dickinson,"Becton Dickinson;Becton, Dickinson",US,us,no,
+Zimmer Biomet,Zimmer Biomet,US,us,no,Zimmer Biomet
+Walmart,Walmart,US,us,no,Walmart
+Target,Target;Target Corporation,US,us,no,
+Home Depot,Home Depot,US,us,no,
+Lowe's,Lowe's,US,us,no,
+Costco,Costco,US,us,no,
+Best Buy,Best Buy,US,us,no,
+Nike,Nike,US,us,no,
+PepsiCo,PepsiCo,US,us,no,
+Coca-Cola,Coca-Cola,US,us,no,
+Procter & Gamble,Procter & Gamble,US,us,no,
+Starbucks,Starbucks,US,us,no,
+McDonald's,McDonald's,US,us,no,
+Micron,Micron,US,us,no,
+Texas Instruments,Texas Instruments,US,us,no,
+Analog Devices,Analog Devices,US,us,no,
+Western Digital,Western Digital,US,us,no,
+Seagate,Seagate,US,us,no,
+Motorola Solutions,Motorola Solutions,US,us,no,
+Zebra Technologies,Zebra Technologies,US,us,no,
+Zoom,Zoom;Zoom Communications;Zoom Video,US,us,no,
+Uber,Uber,US,us,no,Uber
+Lyft,Lyft,US,us,no,
+Airbnb,Airbnb,US,us,no,
+DoorDash,DoorDash,US,us,no,DoorDash
+PayPal,PayPal,US,us,no,
+Visa,Visa;Visa Inc,US,us,no,Visa Inc.
+Mastercard,Mastercard,US,us,no,
+JPMorgan Chase,JPMorgan Chase,US,us,no,
+Bank of America,Bank of America,US,us,no,
+Wells Fargo,Wells Fargo,US,us,no,Wells Fargo
+Citibank,Citibank;Citigroup,US,us,no,
+Capital One,Capital One,US,us,no,
+Southwest Airlines,Southwest Airlines,US,us,no,Southwest Airlines
+American Airlines,American Airlines,US,us,no,
+United Airlines,United Airlines,US,us,no,
+Delta Air Lines,Delta Air Lines,US,us,no,
+Halliburton,Halliburton,US,us,no,
+Schlumberger,Schlumberger;SLB,US,us,no,
+Baker Hughes,Baker Hughes,US,us,no,
+Chemours,Chemours,US,us,no,
+DuPont,DuPont,US,us,no,
+Dow,Dow;Dow Chemical;Dow Inc,US,us,no,
+Corning,Corning,US,us,no,
+Emerson,Emerson;Emerson Electric,US,us,no,
+Rockwell Automation,Rockwell Automation,US,us,no,
+Cirrus Design,Cirrus Design,US,us,no,Cirrus Aircraft
+Peloton,Peloton,US,us,no,
+Roku,Roku,US,us,no,
+Sonos,Sonos,US,us,no,
+GoPro,GoPro,US,us,no,
+Fortinet,Fortinet,US,us,no,Fortinet
+Palo Alto Networks,Palo Alto Networks,US,us,no,
+CrowdStrike,CrowdStrike,US,us,no,
+Cloudflare,Cloudflare,US,us,no,
+ServiceNow,ServiceNow,US,us,no,
+Workday,Workday,US,us,no,
+Adobe,Adobe,US,us,no,
+Snap,Snap;Snap Inc,US,us,no,
+Pinterest,Pinterest,US,us,no,
+Reddit,Reddit,US,us,no,
+Block,"Block;Block, Inc",US,us,no,
+Illumina,Illumina,US,us,no,
+Thermo Fisher,Thermo Fisher,US,us,no,
+Danaher,Danaher,US,us,no,
+Agilent,Agilent,US,us,no,
+10x Genomics,10x Genomics,US,us,no,
+Chervon,Chervon,CN,other,no,Chervon (company)
+EVE Energy,EVE Energy,CN,other,no,EVE Energy
+Greenworks,Greenworks,CN,other,no,Greenworks (company)
+Techtronic Industries,Techtronic Industries,HK,other,no,Techtronic Industries
+Berthold Technologies,Berthold Technologies,DE,europe,no,Berthold Technologies
+Cortado,Cortado Mobile,DE,europe,no,Cortado Mobile Solutions
+Samsung Electronics,Samsung Electronics,KR,other,no,Samsung Electronics
+GlobalFoundries,Globalfoundries,US,us,no,GlobalFoundries
+CASETiFY,Casetagram;Casetify,HK,other,no,Casetify
+iGas USA,iGas USA,US,us,no,
+Leedarson,Leedarson,CN,other,no,Leedarson
+NVC International,NVC International,CN,other,no,NVC Lighting
+JetBlue,JetBlue,US,us,no,JetBlue
+Kastle Systems,Kastle Systems,US,us,no,Kastle Systems
+LVMH,LVMH,FR,europe,no,LVMH
+Securitas,Securitas Technology;Securitas AB,SE,nordic,no,Securitas AB
+Advantech,Advantech,TW,other,no,Advantech
+Grubhub,Grubhub,US,us,no,Grubhub
+Login VSI,Login VSI,US,us,no,Login VSI
+Masimo,Masimo,US,us,no,Masimo
+Rize Home,Rize Home,US,us,no,
+Xperi,Xperi,US,us,no,Xperi
+MikroTik,Mikrotikls,LV,europe,no,MikroTik
+Arista Networks,Arista Networks,US,us,no,Arista Networks
+BNP Paribas,BNP Paribas,FR,europe,no,BNP Paribas
+Frost Bank,Frost Bank,US,us,no,Frost Bank
+Kioxia,Kioxia,JP,other,no,Kioxia
+PNC,PNC Bank,US,us,no,PNC Financial Services
+Regions Bank,Regions Bank,US,us,no,Regions Financial Corporation
+Voltage,Voltage LLC,US,us,no,
+Webkul,Webkul,IN,other,no,
+Deciphera,Deciphera,US,us,no,Deciphera Pharmaceuticals
+Dorco,Dorco,KR,other,no,Dorco
+Navien,Navien,KR,other,no,KD Navien
+OpenBCI,OpenBCl;OpenBCI,US,us,no,OpenBCI
+BIC,Societe BIC,FR,europe,no,Société Bic
+TCL,TCL Technology,CN,other,no,TCL Technology
+Tractor Supply,Tractor Supply,US,us,no,Tractor Supply Company
+Viance,Viance,US,us,no,
+Xiaomi,Xiaomi,CN,other,no,Xiaomi
+Anghami,Anghami,AE,other,no,Anghami
+Hytera,Hytera,CN,other,no,Hytera
+Sagent Pharmaceuticals,Sagent Pharmaceuticals,US,us,no,Sagent Pharmaceuticals
+BH Bikes,BHBikes,ES,europe,no,BH Bikes
+Cresta,Cresta Intelligence,US,us,no,Cresta (company)
+Emteq Labs,Emteq,GB,europe,no,Emteq
+Giant,Giant Manufacturing,TW,other,no,Giant Bicycles
+MediaTek,MediaTek,TW,other,no,MediaTek
+Nova Smar,Nova Smar,BR,other,no,
+X-trodes,X-trodes,IL,other,no,
+Athabasca Oil,Athabasca Oil,CA,other,no,Athabasca Oil Corporation
+CIBC,Canadian Imperial Bank of Commerce,CA,other,no,Canadian Imperial Bank of Commerce
+DistillerSR,DistillerSR,CA,other,no,
+Enseo,Enseo,US,us,no,Enseo
+JUUL Labs,JUUL Labs,US,us,no,Juul
+Ko-fi,Ko-Fi Labs,GB,europe,no,Ko-fi
+Lenovo,Lenovo,HK,other,no,Lenovo
+Luxshare,Luxshare,CN,other,no,Luxshare
+Nidec,Nidec,JP,other,no,Nidec
+Olight,Olightstore,CN,other,no,Olight
+Restaurant Brands International,Restaurant Brands International,CA,other,no,Restaurant Brands International
+Dropbox,Dropbox,US,us,no,Dropbox
+Enel North America,Enel North America,IT,europe,no,Enel North America
+Getty Images,Getty Images,US,us,no,Getty Images
+GE Appliances (Haier),Haier US Appliance,US,us,no,GE Appliances
+Redfin,Redfin,US,us,no,Redfin
+Renesas,Renesas,JP,other,no,Renesas Electronics
+X-Sense,X-Sense Innovations,CN,other,no,
+Medline,Medline Industries,US,us,no,Medline Industries
+Ultrahuman,Ultrahuman Healthcare,IN,other,no,Ultrahuman
+Aylo,Aylo Holdings,LU,europe,no,Aylo
+Acer,Acer Inc,TW,other,no,Acer Inc.
+Hims & Hers,Hims & Hers;Hims Inc,US,us,no,Hims & Hers Health
+BURGA,HAUTICA,LT,europe,no,
+Kick,Kick Streaming,AU,other,no,Kick (service)
+Temu (Whaleco),Whaleco,US,us,no,Temu (marketplace)
+Andorra Assegurances,Andorra Assegurances,AD,europe,no,

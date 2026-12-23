@@ -1,0 +1,77 @@
+{
+  "lookback_days_watchlist": 365,
+  "lookback_days_sweep": 30,
+  "aliases_per_query": 10,
+  "verify_top": 120,
+  "accounts": 100,
+  "weights": {
+    "stakes": 20,
+    "region": 20,
+    "freshness": 15,
+    "size_patents": 15,
+    "repeat": 10,
+    "fit": 10,
+    "in_house_ip": 10
+  },
+  "region_share": {
+    "nordic": 1.0,
+    "europe": 0.7,
+    "us": 0.3,
+    "unknown": 0.0,
+    "other": 0.1
+  },
+  "repeat_share": {
+    "1": 0.2,
+    "2": 0.55,
+    "3": 0.8,
+    "4": 1.0
+  },
+  "tier_share": {
+    "high": 1.0,
+    "medium": 0.6,
+    "low": 0.2,
+    "unknown": 0.0
+  },
+  "fit_share": {
+    "accused_or_declaratory": 0.6,
+    "case_open": 0.2,
+    "early_stage": 0.2
+  },
+  "early_stage_days": 120,
+  "existing_customers": {
+    "Roche": "https://www.stilta.com/",
+    "Alfa Laval": "https://www.stilta.com/",
+    "KUKA": "https://www.stilta.com/",
+    "Spotify": "https://www.stilta.com/",
+    "Maersk": "https://www.stilta.com/"
+  },
+  "patent_assertion_entities": {},
+  "tier_rules": {
+    "size": "high: 10,000+ employees, medium: 500-9,999, low: under 500",
+    "patents": "high: 1,000+ patents, medium: 100-999, low: under 100",
+    "in_house_ip": "high: a source shows an in-house IP team or role, otherwise unknown"
+  },
+  "read_complaints_top": 100,
+  "stakes_share": {
+    "committed_opponent": 0.4,
+    "patents": {
+      "1": 0.1,
+      "2": 0.2,
+      "3": 0.3
+    },
+    "pages": {
+      "0": 0.0,
+      "10": 0.2,
+      "30": 0.3
+    }
+  },
+  "top_list": {
+    "size": 10,
+    "max_per_region": {
+      "nordic": 6,
+      "europe": 3,
+      "us": 2
+    },
+    "min_stakes_share": 0.4
+  }
+}

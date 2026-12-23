@@ -1,0 +1,753 @@
+rank,top10,score,company,country,region,about,industry,headquarters,employees,website,contact_name,contact_title,contact_person_source,contact_phone,contact_phone_label,contact_phone_source,contact_email,contact_email_label,contact_email_source,contact_note,case_name,docket_number,court,date_filed,judge,cause,other_side,law_firms,patents,complaint_pages,case_url,email_subject,email_body
+1,yes,90.0,Electrolux,SE,nordic,Swedish multinational manufacturer and marketer of home appliances,"home appliance industry, consumer goods industry, mechanical engineering",Stockholm,"39,000 employees (2025)",https://www.electroluxgroup.com/,Anna Almén,General Counsel,https://www.electroluxgroup.com/en/?p=46476,+46 8 738 60 00,"Switchboard, Stockholm",https://www.electroluxgroup.com/en/?p=17256,unknown,unknown,unknown,Appointed in 2026 to succeed Ulrika Elfving. Confirm the start date.,"Whirlpool Corp. v. Electrolux Consumer Products, Inc.",1:26-cv-01425,District of Delaware,2026-11-05,Gregory B. Williams,35:271 Patent Infringement,Whirlpool Corp.,unknown,"11,079,118; 12,764,837; 12,787,131",38,https://www.courtlistener.com/docket/75075920/whirlpool-corp-v-electrolux-consumer-products-inc/,Prior art for Whirlpool's '837 and '131 patents,"Dear Anna Almén,
+
+Whirlpool's Delaware complaint of November 5 rests on three microwave-hood patents, and two of them were granted only weeks before the filing.
+
+If post-grant review is open to you, the window for those two closes next summer, so the prior art search has to come early.
+
+Stilta's agents read technical drawings together with the claims and link every finding to its source, so your team can check each one.
+
+Would you give us claim 1 of the '837 patent as a test, and tell us up front what a useful result would have to show?"
+2,yes,89.9,LEGO,DK,nordic,Danish toy manufacturer best known for interlocking-brick construction toys,"video game industry, game industry",Billund,"33,801 employees (end 2025)",https://www.lego.com/,Poul Hartvig Nielsen,Legal Director,https://www.legal500.com/c/denmark/gc-powerlist/denmark-powerlist-2025,+45 79 50 60 70,"Switchboard, Billund",https://www.lego.com/en-sg/aboutus/contact,media@LEGO.com,Press office,https://www.lego.com/en-us/aboutus/news/2026/may/vincent-warnery-appointed-to-lego-group-board-of-directors,Named in the 2025 list. The Group General Counsel is not confirmed.,"Lego Systems, Inc. v. May Patents Ltd.",1:26-cv-15599,District of Massachusetts,2026-12-21,Angel Kelley,28:2201 Declaratory Judgment,May Patents Ltd.,"Day Pitney LLP, Goodwin Square","11,192,002; 12,095,277; 12,288,992",12,https://www.courtlistener.com/docket/75555817/lego-systems-inc-v-may-patents-ltd/,A second line of defence for SMART Play,"Dear Poul Hartvig Nielsen,
+
+Your December 21 complaint argues that the SMART Brick has no display, and it leaves validity for later.
+
+If the court reads “display” more broadly than you do, prior art becomes the next line of defence, and May Patents asserts three related patents with the same title.
+
+Stilta's agents search patents, papers and archived product pages for motion-activated toys and devices, and every finding is cited to its source.
+
+Could we run claim 1 of the '002 patent as a test, against criteria your team sets before we start?"
+3,yes,81.0,Stryker,US,us,American medical technologies company,medical technology,Portage,"56,000 employees (end 2025)",https://stryker.com,Rob Fletcher,"Vice President, Chief Legal Officer",https://stryker.com/in/en/about/our-management/leaders/1361.html,2693852600,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0000310764.json,unknown,unknown,unknown,unknown,"STRYKER CORPORATION v. TREACE MEDICAL CONCEPTS, INC.",2:26-cv-15701,District of New Jersey,2026-12-08,Jamel K. Semper,28:2201 Declaratory Judgment,"Treace Medical Concepts, Inc.",unknown,"9,622,805; 10,874,446; 11,039,873; 11,116,558; 11,602,386; 11,602,387; 11,911,085; 11,937,849; 11,950,819",49,https://www.courtlistener.com/docket/75457862/stryker-corporation-v-treace-medical-concepts-inc/,Syntorr's five suture patents,"Dear Rob Fletcher,
+
+Syntorr filed on December 10 against Iconix Knotless and ProCinch, two days after your own filing against Treace.
+
+All five Syntorr patents concern sutures that vary in thickness.
+
+Stilta reads medical device drawings alongside the text and cites each finding to its source.
+
+Could we test claim 1 of the '635 patent against criteria your team sets first?"
+4,yes,75.1,BMW,DE,europe,"German automobile manufacturer, and conglomerate","automotive industry, manufacture of motor vehicles, aeronautical engineering",Munich,"154,540 employees (2025)",https://www.bmw.com,Andreas Liepe,"Group General Counsel, also responsible for patents",https://chambers.com/lawyer/andreas-liepe-global-2:539761,+49-89-382-0,"Company number, Wikidata",https://www.wikidata.org/wiki/Q26678,unknown,unknown,unknown,unknown,"PANASONIC ENERGY CO., LTD. v. EVE ENERGY CO., LTD.",2:26-cv-01077,Eastern District of Texas,2026-12-01,James Rodney Gilstrap,28:1338 Patent Infringement,"Panasonic Energy Co., Ltd.",Davis Firm PC,"9,337,459; 10,026,938; 11,901,501; 10,601,040; 9,853,286; 12,567,579",78,https://www.courtlistener.com/docket/75274710/panasonic-energy-co-ltd-v-eve-energy-co-ltd/,Panasonic's six battery patents and the iX3,"Dear Andreas Liepe,
+
+Panasonic's December 1 complaint names the iX3 50 xDrive because of the EVE cells inside it.
+
+You may want an independent view of the six patents before relying on the supplier's.
+
+Stilta's agents compare claims with technical documentation and prior art, and cite every finding.
+
+Would one of the six patents be a fair test?"
+5,yes,70.7,Volvo Group,SE,nordic,Swedish manufacturing company,automotive industry,Gothenburg,"102,000 employees (2024)",https://www.volvogroup.com/en/,Nina Aresund,EVP Group Legal & Compliance and General Counsel,https://volvogroup.com/en/investors/corporate-governance/ceo-and-group-executive-board/nina-aresund.html,+46 31 66 00 00,"Switchboard, Gothenburg",https://www.volvogroup.com/en/contact-us.html,unknown,unknown,unknown,unknown,"Longhorn Automotive Group LLC v. Volvo Group North America, LLC",2:26-cv-00235,Eastern District of Texas,2026-03-23,James Rodney Gilstrap,35:271 Patent Infringement,Longhorn Automotive Group LLC,"Rubino Ip; J Thad Heartfield; Rubino Law LLC; Fabricant, Rubino & Lambrianakos LLP","8,810,803; 7,987,002; 7,513,238; 8,085,192",52,https://www.courtlistener.com/docket/72533571/longhorn-automotive-group-llc-v-volvo-group-north-america-llc/,Longhorn's four patents,"Dear Nina Aresund,
+
+Longhorn's case spans headlamp lenses, control systems, fuel injection and GPS data.
+
+That is four separate searches for one team.
+
+Stilta covers mechanics, electronics and software in the same system, with every finding cited to its source.
+
+Is there one of the four where you would still want a stronger reference?"
+6,yes,70.4,Alvotech,IS,nordic,unknown,unknown,unknown,"1,279 employees (2025 average)",unknown,Tanya Zharov,General Counsel,https://www.alvotech.com/team/tanya-zharov,354 422-4500,Number on file with the SEC,https://data.sec.gov/submissions/CIK0001898416.json,alvotech.ir@alvotech.com,Investor relations,https://www.globenewswire.com/news-release/2026/04/30/3285521/0/en/alvotech-announces-a-change-in-its-executive-team.html,Asked to step down in April 2026. Check who has taken over.,"TAKEDA PHARMACEUTICALS USA, INC. v. ALVOTECH HF.",2:26-cv-11301,District of New Jersey,2026-09-01,Evelyn Padin,35:271 Patent Infringement,"Takeda Pharmaceuticals USA, Inc.; Takeda Pharmaceuticals International AG","Morgan, Lewis & Bockius, LLP","9,663,579; 10,004,808; 12,053,526; 12,171,832; 12,544,445; 12,622,969",49,https://www.courtlistener.com/docket/74734873/takeda-pharmaceuticals-usa-inc-v-alvotech-hf/,Six Takeda patents and fourteen from Janssen,"Dear Tanya Zharov,
+
+Alvotech is defending AVT16 against Takeda and AVT05 against Janssen, with twenty patents asserted across two US courts.
+
+The Takeda patents centre on dosing, where the best prior art often sits in trial records and papers and not in patents.
+
+Stilta searches scientific publications and FDA records alongside patents, and cites every finding to its source.
+
+Would one claim from the '579 patent be a fair test, judged against what your counsel has already found?"
+7,yes,69.1,T-Mobile US,US,us,American telecommunications company,"telecommunications industry, mobile phone industry",Bellevue,"About 75,000 employees (end 2025)",https://www.t-mobile.com/,Mark Nelson,EVP and General Counsel,https://www.t-mobile.com/our-story/executive-leadership-team/mark-nelson,800-318-9270,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0001283699.json,unknown,unknown,unknown,unknown,"MASSIVELY BROADBAND LLC v. T-Mobile USA, Inc.",2:26-cv-01085,Eastern District of Texas,2026-12-01,James Rodney Gilstrap,35:271 Patent Infringement,Massively Broadband LLC,Russ August & Kabat - Los Angeles,"7,676,194; 9,722,690; 7,983,613; 8,611,812; 9,667,337; 8,350,763; 8,593,358",55,https://www.courtlistener.com/docket/75281736/massively-broadband-llc-v-t-mobile-usa-inc/,Massively Broadband's ten patents,"Dear Mark Nelson,
+
+Massively Broadband filed two cases against T-Mobile on December 1, with ten patents between them.
+
+Several go back to filings from 2003 to 2008, so the relevant prior art is old and partly offline.
+
+Stilta searches archived product pages and technical documentation as well as patents, and cites every finding.
+
+Could we test one claim from the coverage-map patents?"
+8,yes,65.3,GSK,GB,europe,British multinational pharmaceutical and biotechnology company,"pharmaceutical industry, biotechnology",London,"66,800 employees",https://www.gsk.com/,James Ford,"SVP and Group General Counsel, Legal and Compliance",https://www.gsk.com/en-gb/company/board-of-directors-and-leadership-team/james-ford/,44 20 8047 5000,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0001131399.json,unknown,unknown,unknown,unknown,"Bluefin Biomedicine IP, LLC v. Nuvalent, Inc.",1:26-cv-15238,District of Massachusetts,2026-11-24,Jennifer C. Boal,35:271 Patent Infringement,"Bluefin Biomedicine IP, LLC",Goodwin Procter LLP,"8,481,279; 9,523,130",19,https://www.courtlistener.com/docket/75165556/bluefin-biomedicine-ip-llc-v-nuvalent-inc/,Bluefin's two patents on ALK inhibitors,"Dear James Ford,
+
+Bluefin filed one week after Nelkarmi was approved, on two patents.
+
+A fresh, independent look at the prior art may be useful at this stage.
+
+Stilta searches small molecules, scientific papers and FDA records, and cites every finding to its source.
+
+Would you test it on one claim from the '279 patent?"
+9,yes,63.8,Nokia,FI,nordic,Finnish multinational telecommunications and information technology company,"telecommunications device, computer network, electrical appliance",Espoo,"78,005 employees (2025)",https://www.nokia.com/,Esa Niinimäki,Chief Legal Officer,https://nokia.com/we-are-nokia/leadership-and-governance/group-leadership-team/esa-niinimaki,+358 10 4488 000,"Switchboard, Espoo",https://nokia.com/contact-us,unknown,unknown,unknown,unknown,HIGH IQ NETWORKS LLC v. Nokia Corporation,2:26-cv-00199,Eastern District of Texas,2026-03-13,James Rodney Gilstrap,35:271 Patent Infringement,High IQ Networks LLC,"Cherry Johnson Siegmund James PC, Cherry Johnson Siegmund James PC","6,731,607; 6,952,397; 7,283,478; 7,660,303; 7,697,532; 7,808,931; 7,876,673; 8,009,684; 7,782,763",41,https://www.courtlistener.com/docket/72490288/high-iq-networks-llc-v-nokia-corporation/,High IQ's eight network patents,"Dear Esa Niinimäki,
+
+High IQ asserts eight Orckit and Corrigent patents against the 7750 SR and other products.
+
+For patents of that age, old standards drafts and product manuals can matter more than patent databases.
+
+Stilta maps claims to standards releases and technical documentation, with every finding cited.
+
+Is there a claim where your current references are still thin?"
+10,yes,57.0,Polar Electro,FI,nordic,Manufacturer of sports training devices,unknown,Vihiluoto,"About 1,200 employees",https://www.polar.com/,Sander Werring,CEO,https://www.adpr.co.uk/press-room/polar-appoints-new-ceo/,+358 8 5202 100,"Switchboard, Kempele",https://support.polar.com/e_manuals/V650/Polar_V650_user_manual_English/Content/Disclaimer.htm,unknown,unknown,unknown,Appointed in 2021. Confirm the role. No legal lead is named in public sources.,Slyde Analytics LLC v. POLAR ELECTRO OY,2:26-cv-00416,Eastern District of Texas,2026-05-19,James Rodney Gilstrap,35:271 Patent Infringement,Slyde Analytics LLC,"Fabricant, Rubino & Lambrianakos LLP; Rubino Law LLC; Rubino Ip","9,804,678; 10,198,085; 9,651,922; 9,873,018; 9,536,134",40,https://www.courtlistener.com/docket/73361337/slyde-analytics-llc-v-polar-electro-oy/,Slyde's five patents and the review window,"Dear Sander Werring,
+
+Slyde's May 19 complaint asserts five patents, from watch power modes to stride analysis, and says Polar has known two of them since talks with Myotest.
+
+If inter partes review is an option for you, the one-year window from service may close as early as next May.
+
+Stilta's agents search sports science papers, old product manuals and patents together, and link every finding to its source.
+
+Would claim 1 of the '018 stride patent be a fair test, against criteria your team sets first?"
+11,,75.1,Bosch,DE,europe,German manufacturing company,"semiconductor industry, automotive supplier, home appliance industry",Gerlingen,"About 413,000 employees (end 2025)",https://www.bosch.com/,Nora Klug,"General Counsel, Bosch Group",https://bosch-presse.de/pressportal/de/en/nora-klug-to-be-general-counsel-at-robert-bosch-gmbh-217601.html,+49 711 811-0,Switchboard,https://www.boschwiperblades.com/xc/en-de/imprint.html,unknown,unknown,unknown,Appointed in 2021. Confirm the role.,"PANASONIC ENERGY CO., LTD. v. EVE ENERGY CO., LTD.",2:26-cv-01077,Eastern District of Texas,2026-12-01,James Rodney Gilstrap,28:1338 Patent Infringement,"Panasonic Energy Co., Ltd.",Davis Firm PC,"9,337,459; 10,026,938; 11,901,501; 10,601,040; 9,853,286; 12,567,579",78,https://www.courtlistener.com/docket/75274710/panasonic-energy-co-ltd-v-eve-energy-co-ltd/,Prior art for Panasonic Energy's 6 patents,"Dear Nora Klug,
+
+On December 1 Panasonic Energy filed a patent case against Bosch in the Eastern District of Texas.
+
+The complaint names 6 patents ('459, '938, '501, '040 and more), so there is a lot of prior art to cover before the defence is set.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+12,,69.0,Oura,FI,nordic,Finnish technology company,wearable technology,Linnanmaa,"1,350 employees (June 2026)",https://ouraring.com/,Avonte Campinha-Bacote,General Counsel,https://ouraring.com/leadership,unknown,unknown,unknown,press@ouraring.com,Press office,https://ouraring.com/fi/press,unknown,Illuma LLC v. Oura Health Ltd,2:26-cv-01145,Eastern District of Texas,2026-12-11,James Rodney Gilstrap,35:271 Patent Infringement,Illuma LLC,Rabicoff Law LLC,"9,878,802",4,https://www.courtlistener.com/docket/75501473/illuma-llc-v-oura-health-ltd/,Prior art for Illuma's '802 patent,"Dear Avonte Campinha-Bacote,
+
+On December 11 Illuma filed a patent case against Oura in the Eastern District of Texas.
+
+It rests on one patent, the '802 patent, so one strong reference can change the case.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+13,,67.5,Airbus,FR,europe,pan-European aerospace and defence group,"aircraft construction, aviation, spaceflight",Leiden,"165,294 employees (2025)",https://airbus.com,Stella Belvisi,General Counsel,https://www.airbus.com/en/about-us/our-governance/executive-and-operational-committees,+33 5 81 31 75 00,"Main office, Blagnac",https://airbus.com/en/airbus-contact-us,unknown,unknown,unknown,Older Airbus pages still name John Harrison.,Illuma LLC v. Airbus SE,2:26-cv-01142,Eastern District of Texas,2026-12-11,James Rodney Gilstrap,35:271 Patent Infringement,Illuma LLC,Rabicoff Law LLC,"6,810,310",4,https://www.courtlistener.com/docket/75501272/illuma-llc-v-airbus-se/,Prior art for Illuma's '310 patent,"Dear Stella Belvisi,
+
+On December 11 Illuma filed a patent case against Airbus in the Eastern District of Texas.
+
+It rests on one patent, the '310 patent, so one strong reference can change the case.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+14,,67.4,Axis Communications,SE,nordic,Swedish manufacturer of IP cameras,"closed-circuit television, streaming media, video surveillance",Lund,"About 5,000 employees",https://www.axis.com/,unknown,General Counsel or Head of IP,unknown,+46 46 272 18 00,"Switchboard, Lund",https://www.axis.com/dam/public/permalink/272356/axis-eu-cyber-resilience-act-statement-en-US_272356.pdf,unknown,unknown,unknown,unknown,SensoSure LLC v. Axis Communications AB,2:26-cv-00723,Eastern District of Texas,2026-08-20,James Rodney Gilstrap,35:271 Patent Infringement,SensoSure LLC,unknown,"10,114,608",4,https://www.courtlistener.com/docket/74679307/sensosure-llc-v-axis-communications-ab/,Prior art for SensoSure's '608 patent,"Dear Axis Communications legal team,
+
+On August 20 SensoSure filed a patent case against Axis Communications in the Eastern District of Texas.
+
+It rests on one patent, the '608 patent, so one strong reference can change the case.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+15,,64.8,Ericsson,SE,nordic,Swedish provider of communications technology and services,information and communications technology,Stockholm,"85,417 employees (2026 interim report)",https://www.ericsson.com/,Scott Dresser,SVP and Chief Legal Officer,https://www.ericsson.com/en/about-us/corporate-governance/management/scott-dresser,+46 10 719 00 00,Main number,https://prnewswire.com/news-releases/ericsson-appoints-scott-dresser-as-chief-legal-officer-301504163.html,unknown,unknown,unknown,unknown,G98 Networks LLC v. Ericsson Inc.,2:26-cv-00524,Eastern District of Texas,2026-06-30,James Rodney Gilstrap,35:271 Patent Infringement,G98 Networks LLC,unknown,"11,095,757",5,https://www.courtlistener.com/docket/73556254/g98-networks-llc-v-ericsson-inc/,Prior art for G98 Networks's '757 patent,"Dear Scott Dresser,
+
+On June 30 G98 Networks filed a patent case against Ericsson in the Eastern District of Texas.
+
+It rests on one patent, the '757 patent, so one strong reference can change the case.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+16,,64.5,ASSA ABLOY,SE,nordic,Swedish company,industrial manufacturing,Stockholm,"64,000 employees (2025)",http://www.assaabloy.com/,unknown,General Counsel,unknown,+46 8 506 485 00,"Switchboard, Stockholm",https://www.assaabloy.com/en/com/contact/,info@assaabloy.com,General,https://www.assaabloy.com/en/com/contact/,unknown,WiFidelity LLC v. HID Global Corporation,7:26-cv-00239,Western District of Texas,2026-06-24,Walter David Counts III,35:271 Patent Infringement,WiFidelity LLC,unknown,"9,002,376",5,https://www.courtlistener.com/docket/73524905/wifidelity-llc-v-hid-global-corporation/,Prior art for WiFidelity's '376 patent,"Dear ASSA ABLOY legal team,
+
+On June 24 WiFidelity filed a patent case against ASSA ABLOY in the Western District of Texas.
+
+It rests on one patent, the '376 patent, so one strong reference can change the case.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+17,,62.7,IKEA,SE,nordic,Swedish multinational furniture store chain,"industrial manufacturing, design, retail",unknown,"220,000 employees (2025)",https://www.ikea.com,Kurt-Jörgen Olsson,"General Counsel, Ingka Group",https://www.ikea.com/us/en/newsroom/corporate-news/ingka-group-strengthens-retail-focus-with-new-organisation-puba0349320/,unknown,unknown,unknown,press.office@ingka.com,Ingka Group press office,https://www.ingka.com/contact/,"Inter IKEA Group, which owns the brand, has its own General Counsel.","VDPP, LLC v. IKEA Store",2:26-cv-00234,Eastern District of Texas,2026-03-23,James Rodney Gilstrap,35:271 Patent Infringement,"VDPP, LLC",Armstrong Teasdale LLP St Louis; Ramey LLP,"7,030,902; 9,948,922",7,https://www.courtlistener.com/docket/72533507/vdpp-llc-v-ikea-store/,Prior art for VDPP's 2 patents,"Dear Kurt-Jörgen Olsson,
+
+On March 23 VDPP filed a patent case against IKEA in the Eastern District of Texas.
+
+The complaint names 2 patents ('902, '922), so there is a lot of prior art to cover before the defence is set.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+18,,58.0,Broadcom,US,us,American semiconductor company,semiconductor industry,Palo Alto,"31,000 employees (2026)",https://www.broadcom.com/,Mark Brazeal,Chief Legal and Corporate Affairs Officer,https://www.broadcom.com/company/about-us/executives/mark-brazeal,650-427-6000,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0001730168.json,unknown,unknown,unknown,unknown,University of Virginia Patent Foundation d/b/a UVA Licensing & Ventures Group v. Broadcom Inc.,2:26-cv-01172,Eastern District of Texas,2026-12-22,unknown,35:271 Patent Infringement,University of Virginia Patent Foundation d/b/a UVA Licensing & Ventures Group,Miller Fair Henry PLLC,"9,350,294; 9,979,348; 8,947,912",26,https://www.courtlistener.com/docket/75558227/university-of-virginia-patent-foundation-dba-uva-licensing-ventures/,Prior art for University of Virginia Patent Foundation's 3 patents,"Dear Mark Brazeal,
+
+On December 22 University of Virginia Patent Foundation filed a patent case against Broadcom in the Eastern District of Texas.
+
+The complaint names 3 patents ('294, '348, '912), so there is a lot of prior art to cover before the defence is set.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+19,,55.6,Sinch,SE,nordic,telecommunications and cloud communications platform as a service (PaaS) company,telecommunications industry,Stockholm,"4,040 employees (end 2025)",http://www.sinch.com/,Ilse van der Haar,Chief Legal Officer,https://www.group.sinch.com/corporate-governance/global-leadership-team/,+46 8 446 828 03,"Switchboard, Stockholm",https://sinch.com/contact-us/,unknown,unknown,unknown,unknown,"Pay As You Go, LLC v. Sinch America, Inc.",1:26-cv-11461,Northern District of Illinois,2026-09-18,Thomas Michael Durkin,35:271 Patent Infringement,"Pay As You Go, LLC",Direction IP Law,"7,013,127",39,https://www.courtlistener.com/docket/74815569/pay-as-you-go-llc-v-sinch-america-inc/,Prior art for Pay As You Go's '127 patent,"Dear Ilse van der Haar,
+
+On September 18 Pay As You Go filed a patent case against Sinch in the Northern District of Illinois.
+
+It rests on one patent, the '127 patent, so one strong reference can change the case.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+20,,54.0,AT&T,US,us,American multinational conglomerate,"telecommunications industry, postal and telecommunications services",Dallas,"133,030 employees (end 2025)",https://www.att.com,David R. McAtee II,Senior EVP and General Counsel,https://www.legal500.com/gc-powerlist/texas-2025/david-mcatee/,2108214105,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0000732717.json,unknown,unknown,unknown,unknown,University of Virginia Patent Foundation d/b/a UVA Licensing & Ventures Group v. Broadcom Inc.,2:26-cv-01172,Eastern District of Texas,2026-12-22,unknown,35:271 Patent Infringement,University of Virginia Patent Foundation d/b/a UVA Licensing & Ventures Group,Miller Fair Henry PLLC,"9,350,294; 9,979,348; 8,947,912",26,https://www.courtlistener.com/docket/75558227/university-of-virginia-patent-foundation-dba-uva-licensing-ventures/,Prior art for University of Virginia Patent Foundation's 3 patents,"Dear David R. McAtee II,
+
+On December 22 University of Virginia Patent Foundation filed a patent case against AT&T in the Eastern District of Texas.
+
+The complaint names 3 patents ('294, '348, '912), so there is a lot of prior art to cover before the defence is set.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+21,,48.3,LVMH,FR,europe,French multinational luxury goods conglomerate,retail,unknown,"215,000 (2024) employees",https://www.lvmh.com/,Jean Baptiste Voisin,General Administration & Legal Affairs,https://urd.lvmh.com/en/2025,+33 1 44 13 22 22,"Head office, Paris",https://www.northdata.com/?id=6349799764000768,unknown,unknown,unknown,Sources differ on who leads group legal. Confirm first.,WATCH SKINS CORPORATION v. LVMH Moet Hennessy Louis Vuitton SE,2:26-cv-01158,Eastern District of Texas,2026-12-17,James Rodney Gilstrap,35:271 Patent Infringement,Watch Skins Corporation,Garteiser Honea PLLC,not read,not read,https://www.courtlistener.com/docket/75541869/watch-skins-corporation-v-lvmh-moet-hennessy-louis-vuitton-se/,Prior art for the Watch Skins case,"Dear Jean Baptiste Voisin,
+
+On December 17 Watch Skins filed a patent case against LVMH in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+22,,48.1,Chervon,CN,other,unknown,unknown,unknown,unknown,unknown,Hu Yian,CFO and Joint Company Secretary,https://www.tipranks.com/news/company-announcements/chervon-holdings-announces-key-committee-and-secretary-changes,+86 25 8499 6666,"Headquarters, Nanjing",https://stoculator.com/stock/2285.HK/profile,unknown,unknown,unknown,No General Counsel is named in public sources.,"PANASONIC ENERGY CO., LTD. v. EVE ENERGY CO., LTD.",2:26-cv-01077,Eastern District of Texas,2026-12-01,James Rodney Gilstrap,28:1338 Patent Infringement,"Panasonic Energy Co., Ltd.",Davis Firm PC,"9,337,459; 10,026,938; 11,901,501; 10,601,040; 9,853,286; 12,567,579",78,https://www.courtlistener.com/docket/75274710/panasonic-energy-co-ltd-v-eve-energy-co-ltd/,Prior art for Panasonic Energy's 6 patents,"Dear Hu Yian,
+
+On December 1 Panasonic Energy filed a patent case against Chervon in the Eastern District of Texas.
+
+The complaint names 6 patents ('459, '938, '501, '040 and more), so there is a lot of prior art to cover before the defence is set.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+23,,48.1,EVE Energy,CN,other,"The company provides lithium batteries in China, Hong Kong, Taiwan, the United States, and Europe.",battery industry,Huizhou,unknown,http://www.evebattery.com,Jiang Min,"Board Secretary, VP and CFO",https://au.finance.yahoo.com/quote/300014.SZ/profile,+86 752 5707101,Number in the ESG report,https://static.cninfo.com.cn/finalpage/2026-03-28/1225045420.PDF,Sustainability@evebattery.com,Sustainability office,https://static.cninfo.com.cn/finalpage/2026-03-28/1225045420.PDF,No General Counsel is confirmed.,"PANASONIC ENERGY CO., LTD. v. EVE ENERGY CO., LTD.",2:26-cv-01077,Eastern District of Texas,2026-12-01,James Rodney Gilstrap,28:1338 Patent Infringement,"Panasonic Energy Co., Ltd.",Davis Firm PC,"9,337,459; 10,026,938; 11,901,501; 10,601,040; 9,853,286; 12,567,579",78,https://www.courtlistener.com/docket/75274710/panasonic-energy-co-ltd-v-eve-energy-co-ltd/,Prior art for Panasonic Energy's 6 patents,"Dear Jiang Min,
+
+On December 1 Panasonic Energy filed a patent case against EVE Energy in the Eastern District of Texas.
+
+The complaint names 6 patents ('459, '938, '501, '040 and more), so there is a lot of prior art to cover before the defence is set.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+24,,48.1,Greenworks,CN,other,unknown,unknown,unknown,unknown,unknown,Yin Chen,CEO,https://www.greenworkstools.com/blogs/news/kevin-holzworth-promoted-to-president-of-greenworks-north-america,+1 704 658 0539,"US headquarters, Mooresville",https://www.agrability.org/supplier/greenworks-tools-company/,unknown,unknown,unknown,No legal lead is named in public sources.,"PANASONIC ENERGY CO., LTD. v. EVE ENERGY CO., LTD.",2:26-cv-01077,Eastern District of Texas,2026-12-01,James Rodney Gilstrap,28:1338 Patent Infringement,"Panasonic Energy Co., Ltd.",Davis Firm PC,"9,337,459; 10,026,938; 11,901,501; 10,601,040; 9,853,286; 12,567,579",78,https://www.courtlistener.com/docket/75274710/panasonic-energy-co-ltd-v-eve-energy-co-ltd/,Prior art for Panasonic Energy's 6 patents,"Dear Yin Chen,
+
+On December 1 Panasonic Energy filed a patent case against Greenworks in the Eastern District of Texas.
+
+The complaint names 6 patents ('459, '938, '501, '040 and more), so there is a lot of prior art to cover before the defence is set.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+25,,48.1,Techtronic Industries,HK,other,"manufacturer of power tools, outdoor power equipment, accessories,hand tools, layout and measuring tools, floorcare and appliances",industrial manufacturing,Hong Kong,unknown,http://www.ttigroup.com,Camille Jojo,"Executive Director, Head of Group Legal, Compliance and Corporate Governance",https://finance.yahoo.com/quote/TTNDY/profile?p=TTNDY,+852 2402 6888,"Investor relations, Hong Kong",https://www.businesswire.com/news/home/20220516005729/en,ir@tti.com.hk,Investor relations,https://www.ttigroup.com/documents/annual-report-2025/assets/files/en/tti-annual-report-2025-corporate-information.pdf,unknown,"PANASONIC ENERGY CO., LTD. v. EVE ENERGY CO., LTD.",2:26-cv-01077,Eastern District of Texas,2026-12-01,James Rodney Gilstrap,28:1338 Patent Infringement,"Panasonic Energy Co., Ltd.",Davis Firm PC,"9,337,459; 10,026,938; 11,901,501; 10,601,040; 9,853,286; 12,567,579",78,https://www.courtlistener.com/docket/75274710/panasonic-energy-co-ltd-v-eve-energy-co-ltd/,Prior art for Panasonic Energy's 6 patents,"Dear Camille Jojo,
+
+On December 1 Panasonic Energy filed a patent case against Techtronic Industries in the Eastern District of Texas.
+
+The complaint names 6 patents ('459, '938, '501, '040 and more), so there is a lot of prior art to cover before the defence is set.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+26,,48.0,BNP Paribas,FR,europe,French bank and financial services company,other monetary intermediations,Paris,"180,000 (2025) employees",https://group.bnpparibas,Alice Bonardi,"Group General Counsel from December 31, 2026",https://group.bnpparibas/en/newsroom/press-release/bnp-paribas-appointments-within-the-group-s-executive-committee,9174714792,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0000872786.json,unknown,unknown,unknown,Succeeds Georges Dirani. Now Global Head of Group Dispute Resolution.,Intercurrency Software LLC v. BNP Paribas S.A.,2:26-cv-01138,Eastern District of Texas,2026-12-11,James Rodney Gilstrap,35:271 Patent Infringement,Intercurrency Software LLC,Garteiser Honea PLLC,not read,not read,https://www.courtlistener.com/docket/75500431/intercurrency-software-llc-v-bnp-paribas-sa/,Prior art for the Intercurrency Software case,"Dear Alice Bonardi,
+
+On December 11 Intercurrency Software filed a patent case against BNP Paribas in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+27,,47.9,BIC,FR,europe,French manufacturing company,wholesale trade (business-to-business) of other household goods,Clichy,"14,934 (2025) employees",https://corporate.bic.com/fr-fr/,unknown,unknown,unknown,+33 1 45 19 52 00,"Head office, Clichy",https://ca.finance.yahoo.com/quote/BICEF/profile,unknown,unknown,unknown,No legal lead is confirmed on a current page.,ShaveTastic LLC v. Societe BIC S.A.,2:26-cv-01118,Eastern District of Texas,2026-12-08,James Rodney Gilstrap,35:271 Patent Infringement,ShaveTastic LLC,Rabicoff Law LLC,not read,not read,https://www.courtlistener.com/docket/75460019/shavetastic-llc-v-societe-bic-sa/,Prior art for the ShaveTastic case,"Dear BIC legal team,
+
+On December 8 ShaveTastic filed a patent case against BIC in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+28,,47.8,Microsoft,US,us,American multinational technology corporation,"technology industry, software industry, software development",Redmond,"223,000 employees (2026)",https://www.microsoft.com/,Jonathan Palmer,Chief Legal Officer,https://news.bloomberglaw.com/business-and-practice/microsoft-taps-new-legal-chief-in-latest-c-suite-reshuffle,425-882-8080,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0000789019.json,unknown,unknown,unknown,unknown,"Neural AI, LLC v. Microsoft Corporation",7:26-cv-00483,Western District of Texas,2026-12-17,unknown,35:271 Patent Infringement,"Neural AI, LLC",Susman Godfrey L.L.P.,not read,not read,https://www.courtlistener.com/docket/75541683/neural-ai-llc-v-microsoft-corporation/,Prior art for the Neural AI case,"Dear Jonathan Palmer,
+
+On December 17 Neural AI filed a patent case against Microsoft in the Western District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+29,,47.3,Visa,US,us,American multinational financial services corporation,financial services,Mission Rock,"31,600 (2024) employees",https://corporate.visa.com/,Julie Rottenberg,EVP and General Counsel,https://www.businesswire.com/news/home/20210922005985/en,650-432-7644,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0001403161.json,unknown,unknown,unknown,Source is from 2021. Confirm the role.,"VISA U.S.A. Inc. v. Proxense, LLC",5:26-cv-14869,Northern District of California,2026-11-25,Lisa J. Cisneros,28:2201 Declaratory Judgement,"Proxense, LLC",unknown,not read,not read,https://www.courtlistener.com/docket/75179621/visa-usa-inc-v-proxense-llc/,Visa v. Proxense: the prior art side,"Dear Julie Rottenberg,
+
+On November 25 Visa asked the Northern District of California to clear it of Proxense's patent claims.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+30,,47.1,Verizon,US,us,American broadband and telecommunications company,telecommunications industry,New York City,"89,900 employees (2025)",https://www.verizon.com/,Vandana Venkatesh,EVP and Chief Legal Officer,https://www.verizon.com/about/our-company/executive-bios/vandana-venkatesh,212-395-1000,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0000732712.json,unknown,unknown,unknown,unknown,MASSIVELY BROADBAND LLC v. Cellco Partnership d/b/a Verizon Wireless,2:26-cv-01089,Eastern District of Texas,2026-12-01,James Rodney Gilstrap,35:271 Patent Infringement,Massively Broadband LLC,Russ August & Kabat - Los Angeles,not read,not read,https://www.courtlistener.com/docket/75282150/massively-broadband-llc-v-cellco-partnership-dba-verizon-wireless/,Prior art for the Massively Broadband case,"Dear Vandana Venkatesh,
+
+On December 1 Massively Broadband filed a patent case against Verizon in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+31,,46.8,Securitas,SE,nordic,Swedish security services company,private security company,Stockholm,unknown,https://www.securitas.com/,Frida Rosenholm,General Counsel,https://www.securitas.com/en/about-us/group-management/,+46 10 470 30 00,"Switchboard, Stockholm",https://www.securitas.com/globalassets/com/press-releases-attachments/wkr0006_en_60c2dba7-ba37-4bae-970b-ec1192104549.pdf,press@securitas.com,Press office,https://www.securitas.com/globalassets/com/press-releases-attachments/wkr0006_en_60c2dba7-ba37-4bae-970b-ec1192104549.pdf,unknown,"Interstate Patents, LLC v. Securitas Technology Corporation",4:26-cv-01936,Eastern District of Texas,2026-12-17,Sean D. Jordan,35:271 Patent Infringement,"Interstate Patents, LLC",Antonelli Harrington and Thompson LLP,not read,not read,https://www.courtlistener.com/docket/75538399/interstate-patents-llc-v-securitas-technology-corporation/,Prior art for the Interstate Patents case,"Dear Frida Rosenholm,
+
+On December 17 Interstate Patents filed a patent case against Securitas in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+32,,43.1,GlobalFoundries,US,us,multinational semiconductor company,semiconductor industry,Malta,"14,600 (2021) employees",https://gf.com/,Saam Azar,Chief Legal Officer,https://www.thestockobserver.com/?p=8847511,(518) 305-9013,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0001709048.json,unknown,unknown,unknown,unknown,Tower Semiconductor Ltd. v. Globalfoundries Inc.,7:26-cv-00469,Western District of Texas,2026-12-02,Walter David Counts III,35:271 Patent Infringement,"Tower Semiconductor Ltd.; Newport Fab, LLC d/b/a Tower Semiconductor Newport Beach","The Dacus Firm, P.C.; Cooley, LLP",not read,not read,https://www.courtlistener.com/docket/75289688/tower-semiconductor-ltd-v-globalfoundries-inc/,Prior art for the Tower Semiconductor case,"Dear Saam Azar,
+
+On December 2 Tower Semiconductor filed a patent case against GlobalFoundries in the Western District of Texas.
+
+It is one of 2 separate US patent disputes against GlobalFoundries that we found in the last thirty days.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+33,,42.3,Kinexon,DE,europe,unknown,unknown,unknown,More than 300 employees (2024),unknown,Oliver Trinchera,Co-founder and Co-CEO,https://uk.marketscreener.com/insider/OLIVER-TRINCHERA-A2SJUS/,+49 89 2006 1650,"Office, Munich",https://kinexon.com/imprint,info@kinexon.com,General,https://kinexon.com/imprint,No legal lead is named in public sources.,"WiFidelity LLC v. Kinexon, Inc.",1:26-cv-15798,Northern District of Illinois,2026-12-18,Steven C. Seeger,35:271 Patent Infringement,WiFidelity LLC,Rabicoff Law LLC,not read,not read,https://www.courtlistener.com/docket/75544787/wifidelity-llc-v-kinexon-inc/,Prior art for the WiFidelity case,"Dear Oliver Trinchera,
+
+On December 18 WiFidelity filed a patent case against Kinexon in the Northern District of Illinois.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+34,,42.1,MikroTik,LV,europe,Latvian networking equipment manufacturer,"manufacture of communication equipment, Other information technology and computer service activities",Riga,367 (2023) employees,https://mikrotik.com,unknown,Legal contact,unknown,+371 6 7317700,"Office, Riga",https://mikrotik.com/aboutus,support@mikrotik.com,Product support,https://help.mikrotik.com,unknown,InnoMemory LLC v. SIA Mikrotikls,2:26-cv-01151,Eastern District of Texas,2026-12-14,James Rodney Gilstrap,35:271 Patent Infringement,InnoMemory LLC,Rabicoff Law LLC,not read,not read,https://www.courtlistener.com/docket/75509897/innomemory-llc-v-sia-mikrotikls/,Prior art for the InnoMemory case,"Dear MikroTik legal team,
+
+On December 14 InnoMemory filed a patent case against MikroTik in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+35,,40.6,HMD Global,FI,nordic,Finnish mobile phone manufacturer,electronics industry,Espoo,500+ employees (2024),https://www.hmd.com,Jari Koljonen,General Counsel,https://hmd.com/en_gb/about/jari-koljonen,unknown,unknown,unknown,unknown,unknown,unknown,unknown,OPTICS INNOVATION LLC v. HMD GLOBAL,2:26-cv-00422,Eastern District of Texas,2026-05-21,James Rodney Gilstrap,15:1126 Patent Infringement,Optics Innovation LLC,Davis Firm PC,not read,not read,https://www.courtlistener.com/docket/73380277/optics-innovation-llc-v-hmd-global/,Prior art for the Optics Innovation case,"Dear Jari Koljonen,
+
+On May 21 Optics Innovation filed a patent case against HMD Global in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+36,,40.5,Southwest Airlines,US,us,airline of the United States,air transport,Dallas,"59,793 (2019) employees",https://www.southwest.com/,Jeff Novota,General Counsel & Corporate Secretary,https://www.southwestairlinesinvestorrelations.com/news-events/press-releases/detail/68/southwest-airlines-announces-leadership-updates,2147924000,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0000092380.json,unknown,unknown,unknown,Title from the 2024 appointment.,Intellectual Ventures I LLC v. Southwest Airlines Co,3:26-cv-04491,Northern District of Texas,2026-12-22,Courtney Leigh Coker,35:271 Patent Infringement,Intellectual Ventures I LLC,unknown,not read,not read,https://www.courtlistener.com/docket/75562518/intellectual-ventures-i-llc-v-southwest-airlines-co/,Prior art for the Intellectual Ventures I case,"Dear Jeff Novota,
+
+On December 22 Intellectual Ventures I filed a patent case against Southwest Airlines in the Northern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+37,,40.4,Trane,US,us,"global provider of heating, ventilating and air conditioning systems and building management systems and controls","heating, ventilation, and air conditioning",Dublin,"29,000 employees",https://www.trane.com/,Victoria Lazar,"SVP and General Counsel, Trane Technologies",https://www.tranetechnologies.com/en/index/company/leadership/victoria-lazar.html,+1 704 655 4000,"Main line, Davidson",https://www.tranetechnologies.com/en/index/contact-us.html,unknown,unknown,unknown,unknown,OLLNOVA TECHNOLOGIES LTD. v. TRANE U.S. INC.,2:26-cv-01163,Eastern District of Texas,2026-12-21,James Rodney Gilstrap,35:271 Patent Infringement,Ollnova Technologies Ltd.,Charhon Callahan Robson & Garza PLLC,not read,not read,https://www.courtlistener.com/docket/75553133/ollnova-technologies-ltd-v-trane-us-inc/,Prior art for the Ollnova Technologies case,"Dear Victoria Lazar,
+
+On December 21 Ollnova Technologies filed a patent case against Trane in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+38,,40.3,JetBlue,US,us,airline from the United States,unknown,Long Island City,"20,000 employees",https://www.jetblue.com/,Eileen McCarthy,General Counsel and Corporate Secretary,https://s202.q4cdn.com/853609783/files/doc_financials/2026/ar/JetBlue_2026-Proxy_Web.pdf,+1 718 286 7900,"Corporate number, third-party directory",https://www.globaldata.com/company-profile/jetblue-airways-corp/locations/,unknown,unknown,unknown,unknown,Quantion LLC v. JetBlue Airways Corporation,1:26-cv-01636,District of Delaware,2026-12-17,Unassigned Judge,35:271 Patent Infringement,Quantion LLC,"Silverman, McDonald & Friedman",not read,not read,https://www.courtlistener.com/docket/75533972/quantion-llc-v-jetblue-airways-corporation/,Prior art for the Quantion case,"Dear Eileen McCarthy,
+
+On December 17 Quantion filed a patent case against JetBlue in the District of Delaware.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+39,,40.2,BH Bikes,ES,europe,Bicycle producer,unknown,Vitoria-Gasteiz,unknown,https://www.bhbikes.com,unknown,Managing Director,unknown,+34 945 14 27 00,"Office, Vitoria-Gasteiz",https://www.bhbikes.com/it_IT/privacy,rgpd@bhbikes.com,Data protection contact,https://www.bhbikes.com/it_IT/privacy,unknown,"Lightning Fitness Systems LLC v. BHBikes Europe, SL",2:26-cv-01101,Eastern District of Texas,2026-12-04,James Rodney Gilstrap,35:271 Patent Infringement,Lightning Fitness Systems LLC,Rabicoff Law LLC,not read,not read,https://www.courtlistener.com/docket/75333174/lightning-fitness-systems-llc-v-bhbikes-europe-sl/,Prior art for the Lightning Fitness Systems case,"Dear BH Bikes legal team,
+
+On December 4 Lightning Fitness Systems filed a patent case against BH Bikes in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+40,,40.2,Emteq Labs,GB,europe,unknown,unknown,unknown,unknown,unknown,Charles Nduka,Founder and Chief Scientific Officer,https://www.cbinsights.com/company/emteq/people,unknown,unknown,unknown,info@emteqlabs.com,General,https://enterpriseleague.com/company/emteq-labs,No legal lead is named in public sources.,Genesis Growth Tech LLC v. Emteq Limited,2:26-cv-01097,Eastern District of Texas,2026-12-03,Robert William Schroeder III,35:271 Patent Infringement,Genesis Growth Tech LLC,Rabicoff Law LLC,not read,not read,https://www.courtlistener.com/docket/75309890/genesis-growth-tech-llc-v-emteq-limited/,Prior art for the Genesis Growth Tech case,"Dear Charles Nduka,
+
+On December 3 Genesis Growth Tech filed a patent case against Emteq Labs in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+41,,40.2,Uber,US,us,"peer-to-peer ridesharing, food delivery, and transportation network company headquartered in San Francisco, California","information technology, passenger transport",San Francisco,"12,000 (2017) employees",https://www.uber.com/,Tony West,Chief Legal Officer,https://techcrunch.com/2017/10/27/tony-west-leaves-pepsi-to-become-ubers-new-chief-legal-officer/,415-612-8582,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0001543151.json,unknown,unknown,unknown,A departure has been reported. Confirm who holds the role.,"OrderMagic LLC v. Uber Technologies, Inc.",7:26-cv-00480,Western District of Texas,2026-12-15,Walter David Counts III,35:271 Patent Infringement,OrderMagic LLC,Rabicoff Law LLC,not read,not read,https://www.courtlistener.com/docket/75517705/ordermagic-llc-v-uber-technologies-inc/,Prior art for the OrderMagic case,"Dear Tony West,
+
+On December 15 OrderMagic filed a patent case against Uber in the Western District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+42,,40.1,Andorra Assegurances,AD,europe,unknown,unknown,unknown,unknown,unknown,unknown,Managing Director,unknown,+376 873 300,"Andbank, Andorra",https://www.andbank.com/andorra/ca/contacte/,info@andbank.com,"Andbank, general",https://www.andbank.com/andorra/ca/contacte/,unknown,"Cedar Lane Technologies Inc. v. Andorra Assegurances Agrcol Reig, SAU",2:26-cv-01094,Eastern District of Texas,2026-12-02,James Rodney Gilstrap,35:271 Patent Infringement,Cedar Lane Technologies Inc.,Rabicoff Law LLC,not read,not read,https://www.courtlistener.com/docket/75292738/cedar-lane-technologies-inc-v-andorra-assegurances-agrcol-reig-sau/,Prior art for the Cedar Lane Technologies case,"Dear Andorra Assegurances legal team,
+
+On December 2 Cedar Lane Technologies filed a patent case against Andorra Assegurances in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+43,,40.1,Cortado,DE,europe,unknown,unknown,unknown,unknown,unknown,Michael Rödiger,Managing Director,https://cortado.com/en/imprint/,+49 30 408 198 500,"Office, Berlin",https://cortado.com/en/imprint/,info@cortado.com,General,https://cortado.com/en/imprint/,No legal lead is named in public sources.,Nextronics LLC v. Cortado Mobile Solutions GmbH,2:26-cv-01070,Eastern District of Texas,2026-11-30,James Rodney Gilstrap,35:271 Patent Infringement,Nextronics LLC,Rabicoff Law LLC,not read,not read,https://www.courtlistener.com/docket/75238949/nextronics-llc-v-cortado-mobile-solutions-gmbh/,Prior art for the Nextronics case,"Dear Michael Rödiger,
+
+On November 30 Nextronics filed a patent case against Cortado in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+44,,40.1,Ko-fi,GB,europe,unknown,unknown,unknown,unknown,unknown,Simon Ellington,Co-founder and director,https://pay.company-information.service.gov.uk/company/11087704/officers,unknown,unknown,unknown,unknown,unknown,unknown,No legal lead is named in public sources.,Videotex LLC v. Ko-Fi Labs Limited,2:26-cv-01078,Eastern District of Texas,2026-12-01,James Rodney Gilstrap,35:271 Patent Infringement,Videotex LLC,Rabicoff Law LLC,not read,not read,https://www.courtlistener.com/docket/75276170/videotex-llc-v-ko-fi-labs-limited/,Prior art for the Videotex case,"Dear Simon Ellington,
+
+On December 1 Videotex filed a patent case against Ko-fi in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+45,,40.0,Medtronic,US,us,medical device company,medical technology industry,Republic of Ireland,"86,000 (2018) employees",https://www.medtronic.com/,Michelle Quinn,"EVP, General Counsel & Secretary",https://www.medtronic.com/en-us/our-company/leadership/michelle-quinn.html,01135314381700,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0001613103.json,unknown,unknown,unknown,unknown,Illuma LLC v. Medtronic Ireland Limited,2:26-cv-01143,Eastern District of Texas,2026-12-11,James Rodney Gilstrap,35:271 Patent Infringement,Illuma LLC,Rabicoff Law LLC,not read,not read,https://www.courtlistener.com/docket/75501384/illuma-llc-v-medtronic-ireland-limited/,Prior art for the Illuma case,"Dear Michelle Quinn,
+
+On December 11 Illuma filed a patent case against Medtronic in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+46,,40.0,PNC,US,us,North American bank,"economics of banking, financial services, financial sector",unknown,"52,906 employees",https://www.pnc.com/,Laura L. Long,General Counsel,https://www.pnc.com/en/about-pnc/company-profile/leadership-team/laura-l-long.html,888-762-2265,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0000713676.json,unknown,unknown,unknown,unknown,"Intercurrency Software LLC v. PNC Bank, N.A.",2:26-cv-01137,Eastern District of Texas,2026-12-11,James Rodney Gilstrap,35:271 Patent Infringement,Intercurrency Software LLC,Garteiser Honea PLLC,not read,not read,https://www.courtlistener.com/docket/75500404/intercurrency-software-llc-v-pnc-bank-na/,Prior art for the Intercurrency Software case,"Dear Laura L. Long,
+
+On December 11 Intercurrency Software filed a patent case against PNC in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+47,,40.0,Wells Fargo,US,us,American multinational banking and financial services company,"financial services, economics of banking, financial sector",San Francisco,"150,500 employees",https://www.wellsfargo.com/,Ellen R. Patterson,"Senior EVP, General Counsel",https://www.wellsfargo.com/about/corporate/governance/,8008693557,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0000072971.json,unknown,unknown,unknown,unknown,"Intercurrency Software LLC v. Wells Fargo Bank, N.A.",2:26-cv-01135,Eastern District of Texas,2026-12-11,James Rodney Gilstrap,35:271 Patent Infringement,Intercurrency Software LLC,Garteiser Honea PLLC,not read,not read,https://www.courtlistener.com/docket/75500121/intercurrency-software-llc-v-wells-fargo-bank-na/,Prior art for the Intercurrency Software case,"Dear Ellen R. Patterson,
+
+On December 11 Intercurrency Software filed a patent case against Wells Fargo in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+48,,39.8,BURGA,LT,europe,unknown,unknown,unknown,unknown,unknown,unknown,CEO,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,"BRUMATE, LLC v. UAB HAUTICA d/b/a BURGA",1:26-cv-02547,Southern District of Indiana,2026-11-23,James Russell Sweeney II,35:271 Patent Infringement,"Brumate, LLC","Reichel Stohry Dean LLP, Reichel Stohry Dean LLP",not read,not read,https://www.courtlistener.com/docket/75158834/brumate-llc-v-uab-hautica-dba-burga/,Prior art for the Brumate case,"Dear BURGA legal team,
+
+On November 23 Brumate filed a patent case against BURGA in the Southern District of Indiana.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+49,,39.8,Berthold Technologies,DE,europe,unknown,unknown,unknown,unknown,unknown,Hans Josef Oberhofer,Managing Director,https://de.industryarena.com/berthold/impressum,+49 7081 177-0,"Main number, Bad Wildbad",https://www.berthold.com/fileadmin/DownloadsUnprotected/Service/How-to-find-BERTHOLD.pdf,Info@Berthold.com,General,https://www.berthold.com/fileadmin/DownloadsUnprotected/Service/How-to-find-BERTHOLD.pdf,Name from a third-party copy of the imprint. Confirm first.,Captronics LLC v. Berthold Technologies GmbH & Co. KG,2:26-cv-01059,Eastern District of Texas,2026-11-24,unknown,35:271 Patent Infringement,Captronics LLC,Rabicoff Law LLC,not read,not read,https://www.courtlistener.com/docket/75171311/captronics-llc-v-berthold-technologies-gmbh-co-kg/,Prior art for the Captronics case,"Dear Hans Josef Oberhofer,
+
+On November 24 Captronics filed a patent case against Berthold Technologies in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+50,,39.8,Enel North America,IT,europe,"American company headquartered in Andover, MA, United States",unknown,unknown,unknown,unknown,unknown,General Counsel,unknown,+1 978 681 1900,"Headquarters, Andover",https://www.cbinsights.com/company/enel-north-america,unknown,unknown,unknown,unknown,"Causam Enterprises, Inc. v. Enel North America, Inc.",7:26-cv-00465,Western District of Texas,2026-11-25,unknown,35:271 Patent Infringement,"Causam Enterprises, Inc.","Cherry Johnson Siegmund James, PLLC",not read,not read,https://www.courtlistener.com/docket/75176216/causam-enterprises-inc-v-enel-north-america-inc/,Prior art for the Causam Enterprises case,"Dear Enel North America legal team,
+
+On November 25 Causam Enterprises filed a patent case against Enel North America in the Western District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+51,,39.8,Fortinet,US,us,network security corporation,computer security,Sunnyvale,"15,109 (2025) employees",http://www.fortinet.com/,unknown,Chief Legal Officer,unknown,408-235-7700,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0001262039.json,unknown,unknown,unknown,unknown,"Encryptawave Technologies LLC v. Fortinet, Inc.",2:26-cv-01108,Eastern District of Texas,2026-12-07,James Rodney Gilstrap,35:271 Patent Infringement,Encryptawave Technologies LLC,"Direction IP Law; David R. Bennett, Direction IP Law",not read,not read,https://www.courtlistener.com/docket/75392172/encryptawave-technologies-llc-v-fortinet-inc/,Prior art for the Encryptawave Technologies case,"Dear Fortinet legal team,
+
+On December 7 Encryptawave Technologies filed a patent case against Fortinet in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+52,,39.6,Amazon,US,us,American multinational technology company,"retail, web hosting service, web service",Seattle,"1,500,000 (2023) employees",https://www.amazon.com/,David Zapolsky,"SVP, Chief Global Affairs & Legal Officer",https://www.aboutamazon.com/news/amazon-s-team-members,2062661000,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0001018724.json,unknown,unknown,unknown,unknown,MASSIVELY BROADBAND LLC v. Amazon.com Services LLC,2:26-cv-01091,Eastern District of Texas,2026-12-01,James Rodney Gilstrap,35:271 Patent Infringement,Massively Broadband LLC,Russ August & Kabat - Los Angeles,not read,not read,https://www.courtlistener.com/docket/75282414/massively-broadband-llc-v-amazoncom-services-llc/,Prior art for the Massively Broadband case,"Dear David Zapolsky,
+
+On December 1 Massively Broadband filed a patent case against Amazon in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+53,,39.6,Cisco,US,us,American multinational technology company,"telecommunications industry, networking hardware, infrastructure platform",San Jose,"86,200 (2025) employees",https://www.cisco.com/,Dev Stahlkopf,EVP and Chief Legal Officer,https://newsroom.cisco.com/c/r/newsroom/en/us/executives/dev-stahlkopf.html,4085264000,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0000858877.json,unknown,unknown,unknown,unknown,"MASSIVELY BROADBAND LLC v. CISCO SYSTEMS, INC.",2:26-cv-01088,Eastern District of Texas,2026-12-01,James Rodney Gilstrap,35:271 Patent Infringement,Massively Broadband LLC,Russ August & Kabat - Los Angeles,not read,not read,https://www.courtlistener.com/docket/75282087/massively-broadband-llc-v-cisco-systems-inc/,Prior art for the Massively Broadband case,"Dear Dev Stahlkopf,
+
+On December 1 Massively Broadband filed a patent case against Cisco in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+54,,39.6,HP,US,us,American information technology company,"computer hardware industry, software industry, information technology industry",Palo Alto,"55,000 (2025) employees",https://www.hp.com/,Julie Jacobs,Chief Legal Officer and General Counsel,https://www.hp.com/us/en/hp-information/executive-team/team.html,6508571501,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0000047217.json,unknown,unknown,unknown,unknown,MASSIVELY BROADBAND LLC v. HP INC.,2:26-cv-01090,Eastern District of Texas,2026-12-01,James Rodney Gilstrap,35:271 Patent Infringement,Massively Broadband LLC,Russ August & Kabat - Los Angeles,not read,not read,https://www.courtlistener.com/docket/75282237/massively-broadband-llc-v-hp-inc/,Prior art for the Massively Broadband case,"Dear Julie Jacobs,
+
+On December 1 Massively Broadband filed a patent case against HP in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+55,,39.6,Samsung Electronics,KR,other,South Korean multinational electronics corporation,electronics industry,Suwon,"109,541 (2021) employees",https://samsung.com/,Charles (Chang Sik) Kim,"EVP, Head of Licensing Team",https://www.worldipreview.com/global-in-house-elite-2026/charles-kim,+82 2 2255 9000,Investor relations,https://www.samsung.com/global/ir/ir-resources/contact,ircontactus@samsung.com,Investor relations,https://www.samsung.com/global/ir/ir-resources/contact,unknown,"QuanteFi Corporation v. Samsung Electronics Co., Ltd",2:26-cv-01150,Eastern District of Texas,2026-12-14,James Rodney Gilstrap,35:271 Patent Infringement,QuanteFi Corporation,Russ August & Kabat - Los Angeles,not read,not read,https://www.courtlistener.com/docket/75508268/quantefi-corporation-v-samsung-electronics-co-ltd/,Prior art for the QuanteFi case,"Dear Charles (Chang Sik) Kim,
+
+On December 14 QuanteFi filed a patent case against Samsung Electronics in the Eastern District of Texas.
+
+It is one of 2 separate US patent disputes against Samsung Electronics that we found in the last thirty days.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+56,,39.3,Apple,US,us,"American multinational technology company based in Cupertino, California","software industry, consumer electronics industry",Cupertino,"167,000 (2026) employees",https://apple.com/at/,Jennifer Newstead,"SVP, General Counsel and Government Affairs",https://www.apple.com/au/newsroom/2025/12/apple-announces-executive-transitions,(408) 996-1010,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0000320193.json,unknown,unknown,unknown,unknown,Massively Broadband LLC v. Apple Inc.,7:26-cv-00461,Western District of Texas,2026-11-23,Walter David Counts III,35:271 Patent Infringement,Massively Broadband LLC,K&L Gates LLP,not read,not read,https://www.courtlistener.com/docket/75164433/massively-broadband-llc-v-apple-inc/,Prior art for the Massively Broadband case,"Dear Jennifer Newstead,
+
+On November 23 Massively Broadband filed a patent case against Apple in the Western District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+57,,39.3,Google,US,us,"American multinational technology company, a subsidiary of Alphabet Inc.","Internet industry, software industry, internet marketing",Mountain View,"53,600 (2014) employees",https://about.google/,Halimah DeLaine Prado,General Counsel,https://blog.google/authors/halimah-delaine-prado/,650-253-0000,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0001824723.json,unknown,unknown,unknown,unknown,X-System Limited v. Google LLC,2:26-cv-13640,Central District of California,2026-11-23,Stephen Victor Wilson,35:271 Patent Infringement,X-System Limited,"McCarter & English, LLP; Prince Lobel Tye LLP",not read,not read,https://www.courtlistener.com/docket/75158460/x-system-limited-v-google-llc/,Prior art for the X-System case,"Dear Halimah DeLaine Prado,
+
+On November 23 X-System filed a patent case against Google in the Central District of California.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+58,,39.3,Walmart,US,us,American discount department store chain,"retail, retail chain, big-box store",Bentonville,"2,300,000 (2021) employees",https://www.walmart.com/,Erin Nealy Cox,"EVP, Chief Legal Officer and Corporate Secretary",https://corporate.walmart.com/news/2026/03/12/walmart-names-erin-nealy-cox-as-chief-legal-officer,5012734000,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0000104169.json,unknown,unknown,unknown,unknown,KIWI Intellectual Assets Corporation v. Walmart Inc.,2:26-cv-01055,Eastern District of Texas,2026-11-24,James Rodney Gilstrap,35:271 Patent Infringement,KIWI Intellectual Assets Corporation,"Prince, Lobel & Tye, LLP",not read,not read,https://www.courtlistener.com/docket/75165287/kiwi-intellectual-assets-corporation-v-walmart-inc/,Prior art for the KIWI Intellectual Assets case,"Dear Erin Nealy Cox,
+
+On November 24 KIWI Intellectual Assets filed a patent case against Walmart in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+59,,37.6,Aylo,LU,europe,Canadian Internet pornography company,pornography industry,Luxembourg,unknown,https://aylo.com/,unknown,General Counsel,unknown,+1 514 359 3555,"Office, Montreal",https://www.aylo.com/contact/,info.montreal@aylo.com,General,https://www.aylo.com/contact/,unknown,Nokia Technologies OY v. Aylo Holdings S. r.l.,2:26-cv-00882,Eastern District of Texas,2026-10-02,James Rodney Gilstrap,28:1338 Patent Infringement,Nokia Technologies OY,McKool Smith Dallas,not read,not read,https://www.courtlistener.com/docket/74913569/nokia-technologies-oy-v-aylo-holdings-s-rl/,Prior art for the Nokia Technologies case,"Dear Aylo legal team,
+
+On October 2 Nokia Technologies filed a patent case against Aylo in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+60,,37.3,Cirrus Design,US,us,aircraft manufacturer in the United States,aerospace industry,Duluth,"2,418 (2023) employees",http://www.cirrusaircraft.com/,unknown,General Counsel,unknown,+1 218 788 3000,"Company line, Duluth",https://cirrusaircraft.com/about/,unknown,unknown,unknown,unknown,Automatic Landing Systems Company v. Cirrus Design Corporation d/b/a Cirrus Aircraft Corporation,2:26-cv-01159,Eastern District of Texas,2026-12-18,James Rodney Gilstrap,35:271 Patent Infringement,Automatic Landing Systems Company,"Findlay Craft, P.C.",not read,not read,https://www.courtlistener.com/docket/75543364/automatic-landing-systems-company-v-cirrus-design-corporation-dba-cirrus/,Prior art for the Automatic Landing Systems case,"Dear Cirrus Design legal team,
+
+On December 18 Automatic Landing Systems filed a patent case against Cirrus Design in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+61,,36.3,Getty Images,US,us,American visual media company,publishing,Seattle,"1,700 (2024) employees",https://www.gettyimages.com,Kjelti Kellough,"SVP, General Counsel and Corporate Secretary",https://investors.gettyimages.com/node/16111/html,(206) 925-5000,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0001898496.json,unknown,unknown,unknown,unknown,"Cascade Systems LLC v. Getty Images Holdings, Inc.",1:26-cv-01525,District of Delaware,2026-11-24,Unassigned Judge,35:271 Patent Infringement,Cascade Systems LLC,unknown,not read,not read,https://www.courtlistener.com/docket/75165225/cascade-systems-llc-v-getty-images-holdings-inc/,Prior art for the Cascade Systems case,"Dear Kjelti Kellough,
+
+On November 24 Cascade Systems filed a patent case against Getty Images in the District of Delaware.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+62,,35.9,TCL,CN,other,Chinese multinational technology company,"technology, electronics, semiconductor",Huizhou,"50,000 (2022) employees",https://www.tcl.com/,Daniel Fu,General Counsel,https://www.via-la.com/atsc3-0-tcl-licensor-pressrelease2025/,+852 2437 7300,"TCL Electronics, Hong Kong",https://electronics.tcl.com/en/ir/contact.php,hk.info@tcl.com,General,https://electronics.tcl.com/en/ir/contact.php,unknown,RP Tech LLC v. TCL Technology Group Corporation,2:26-cv-01126,Eastern District of Texas,2026-12-09,James Rodney Gilstrap,28:1338 Patent Infringement,RP Tech LLC,Rubino Ip; Rubino Law LLC,not read,not read,https://www.courtlistener.com/docket/75489187/rp-tech-llc-v-tcl-technology-group-corporation/,Prior art for the RP Tech case,"Dear Daniel Fu,
+
+On December 9 RP Tech filed a patent case against TCL in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+63,,35.9,Xiaomi,CN,other,Chinese electronics company,"consumer electronics industry, home appliance, mobile phone",Beijing,"16,683 (2018) employees",https://www.mi.com/,Zhen Liu,"General Manager, Legal Department",https://chambers.com/lawyer/zhen-liu-global-2:25669215,unknown,unknown,unknown,unknown,unknown,unknown,Na Wei leads IP strategy.,"RP Tech LLC v. Xiaomi Communications Co., Ltd.",2:26-cv-01125,Eastern District of Texas,2026-12-09,James Rodney Gilstrap,28:1338 Patent Infringement,RP Tech LLC,Rubino Law LLC; Rubino Ip,not read,not read,https://www.courtlistener.com/docket/75489158/rp-tech-llc-v-xiaomi-communications-co-ltd/,Prior art for the RP Tech case,"Dear Zhen Liu,
+
+On December 9 RP Tech filed a patent case against Xiaomi in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+64,,35.7,MediaTek,TW,other,Taiwanese semiconductor company,semiconductor industry,Hsinchu City,"17,377 (2021) employees",https://www.mediatek.com/,David Su,General Counsel,https://www.mediatek.com/investor-relations/corporate-governance,+886 3 567 0766,"Headquarters, Hsinchu",https://www.mediatek.com/company/contact-us,unknown,unknown,unknown,Named in a 2019 board decision. Confirm the role.,"Uniquify IP Holdings, LLC v. MediaTek Inc.",2:26-cv-01106,Eastern District of Texas,2026-12-04,unknown,35:271 Patent Infringement,"Uniquify IP Holdings, LLC","Fabricant, Rubino & Lambrianakos LLP",not read,not read,https://www.courtlistener.com/docket/75334228/uniquify-ip-holdings-llc-v-mediatek-inc/,Prior art for the Uniquify IP Holdings case,"Dear David Su,
+
+On December 4 Uniquify IP Holdings filed a patent case against MediaTek in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+65,,35.6,Lenovo,HK,other,Chinese multinational technology company established in 1984,"electronics, computer hardware industry",unknown,"77,000 (2023) employees",https://www.lenovo.com/,David C. Carroll,"SVP, Chief Legal and Corporate Responsibility Officer",https://www.lenovo.com/us/en/about/who-we-are/our-leadership/,unknown,unknown,unknown,ir@lenovo.com,Investor relations,https://investor.lenovo.com/en/ir/contact.php,unknown,MASSIVELY BROADBAND LLC v. Lenovo Group Limited,2:26-cv-01092,Eastern District of Texas,2026-12-01,James Rodney Gilstrap,35:271 Patent Infringement,Massively Broadband LLC,Russ August & Kabat - Los Angeles,not read,not read,https://www.courtlistener.com/docket/75282897/massively-broadband-llc-v-lenovo-group-limited/,Prior art for the Massively Broadband case,"Dear David C. Carroll,
+
+On December 1 Massively Broadband filed a patent case against Lenovo in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+66,,35.3,Renesas,JP,other,company,semiconductor industry,Tokyo,"21,204 employees",https://www.renesas.com/,Takahiro Homma,General Counsel,https://www.legal500.com/gc-powerlist/japan-2026/takahiro-homma-3/,+81 3 6773 3001,"Office of the CEO, Tokyo",https://www.renesas.com/document/rep/corporate-governance-report,unknown,unknown,unknown,unknown,"Navitas Semiconductor USA, Inc. v. Renesas Electronics Coporation",2:26-cv-01056,Eastern District of Texas,2026-11-24,James Rodney Gilstrap,35:271 Patent Infringement,"Navitas Semiconductor USA, Inc.",Armond Wilson LLP,not read,not read,https://www.courtlistener.com/docket/75167246/navitas-semiconductor-usa-inc-v-renesas-electronics-coporation/,Prior art for the Navitas Semiconductor USA case,"Dear Takahiro Homma,
+
+On November 24 Navitas Semiconductor USA filed a patent case against Renesas in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+67,,32.9,iGas USA,US,us,unknown,unknown,unknown,unknown,unknown,Ben Meng,CEO & Founder,https://www.zawya.com/en/press-release/companies-news/igas-usa-opens-two-new-production-facilities-in-abu-dhabi-revdtsgj,+1 813 443 0757,"Main number, Tampa",https://www.achrnews.com/directories/2937-hvacr-directory/listing/19393-igas-usa-inc,unknown,unknown,unknown,No legal lead is named in public sources. Title from 2022.,"The Chemours Company FC, LLC v. iGas USA, Inc.",8:26-cv-03862,Middle District of Florida,2026-12-21,unknown,35:271 Patent Infringement,"The Chemours Company FC, LLC",DLA Piper LLP (US),not read,not read,https://www.courtlistener.com/docket/75554241/the-chemours-company-fc-llc-v-igas-usa-inc/,Prior art for the Chemours Company FC case,"Dear Ben Meng,
+
+On December 21 Chemours Company FC filed a patent case against iGas USA in the Middle District of Florida.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+68,,32.8,DoorDash,US,us,American food delivery company,"food delivery, logistics",San Francisco,unknown,https://www.doordash.com/,Tia Sherringham,General Counsel and Secretary,https://chambers.com/lawyer/tia-sherringham-global-2:26534775,650-487-3970,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0001792789.json,unknown,unknown,unknown,unknown,"OrderMagic LLC v. DoorDash, Inc.",1:26-cv-01637,District of Delaware,2026-12-17,Unassigned Judge,35:271 Patent Infringement,OrderMagic LLC,"Silverman, McDonald & Friedman",not read,not read,https://www.courtlistener.com/docket/75533999/ordermagic-llc-v-doordash-inc/,Prior art for the OrderMagic case,"Dear Tia Sherringham,
+
+On December 17 OrderMagic filed a patent case against DoorDash in the District of Delaware.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+69,,32.8,Kastle Systems,US,us,unknown,unknown,unknown,unknown,unknown,Haniel Lynn,CEO,https://www.kastle.com/wp-content/uploads/2018/12/Press-Release-Haniel-Lynn-Appointed-as-CEO-of-Kastle-Systems-11.28.18FINAL.pdf,+1 855 527 8531,General support line,https://www.kastle.com/contact/,unknown,unknown,unknown,The company has advertised for a General Counsel.,"Interstate Patents, LLC v. Kastle Systems International LLC",4:26-cv-01935,Eastern District of Texas,2026-12-17,Sean D. Jordan,35:271 Patent Infringement,"Interstate Patents, LLC",Antonelli Harrington and Thompson LLP,not read,not read,https://www.courtlistener.com/docket/75537937/interstate-patents-llc-v-kastle-systems-international-llc/,Prior art for the Interstate Patents case,"Dear Haniel Lynn,
+
+On December 17 Interstate Patents filed a patent case against Kastle Systems in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+70,,32.7,Grubhub,US,us,American on-demand restaurant food delivery service,unknown,Chicago,unknown,https://www.grubhub.com/,Margo Drucker,Chief Legal Officer,https://in.marketscreener.com/insider/MARGO-DRUCKER-A1P7XN/,646-527-7672,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0001594109.json,unknown,unknown,unknown,Grubhub now belongs to Wonder. Confirm the role.,OrderMagic LLC v. Grubhub Inc.,1:26-cv-15653,Northern District of Illinois,2026-12-15,April M. Perry,35:271 Patent Infringement,OrderMagic LLC,Rabicoff Law LLC,not read,not read,https://www.courtlistener.com/docket/75518563/ordermagic-llc-v-grubhub-inc/,Prior art for the OrderMagic case,"Dear Margo Drucker,
+
+On December 15 OrderMagic filed a patent case against Grubhub in the Northern District of Illinois.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+71,,32.7,Login VSI,US,us,Workplace software,unknown,unknown,unknown,https://www.loginvsi.com/,John Vigeant,CEO,https://loginvsi.com/company/leadership,+1 844 828 3693,"Office, Boston",https://loginvsi.com/contact,unknown,unknown,unknown,No legal lead is named in public sources.,"Nerdio, Inc. v. Login VSI Inc.",1:26-cv-15529,District of Massachusetts,2026-12-15,Julia E. Kobick,35:271 Patent Infringement,"Nerdio, Inc.","Global IP Law Group, LLC",not read,not read,https://www.courtlistener.com/docket/75519817/nerdio-inc-v-login-vsi-inc/,Prior art for the Nerdio case,"Dear John Vigeant,
+
+On December 15 Nerdio filed a patent case against Login VSI in the District of Massachusetts.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+72,,32.7,Masimo,US,us,American healthcare company,medical equipment,Irvine,unknown,http://www.masimo.com/,unknown,General Counsel,unknown,+1 949 297 7000,"Headquarters, Irvine",https://masimo.com/company/contact/contact-us,unknown,unknown,unknown,The previous General Counsel left in 2025.,"Encelion LLC v. Masimo Americas, Inc.",1:26-cv-01632,District of Delaware,2026-12-16,Unassigned Judge,35:271 Patent Infringement,Encelion LLC,"Silverman, McDonald & Friedman",not read,not read,https://www.courtlistener.com/docket/75524178/encelion-llc-v-masimo-americas-inc/,Prior art for the Encelion case,"Dear Masimo legal team,
+
+On December 16 Encelion filed a patent case against Masimo in the District of Delaware.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+73,,32.7,Rize Home,US,us,unknown,unknown,unknown,unknown,unknown,unknown,CEO,unknown,+1 844 545 8865,Customer line,https://rizehome.com/pages/contact-us,happysleep@rizehome.com,Customer service,https://rizehome.com/pages/contact-us,unknown,"Star Seeds Co., Ltd. v. Rize Home LLC",1:26-cv-03272,Northern District of Ohio,2026-12-15,Bridget Meehan Brennan,35:271 Patent Infringement,"Star Seeds Co., Ltd.",Freeman Mathis & Gary - Beachwood,not read,not read,https://www.courtlistener.com/docket/75520398/star-seeds-co-ltd-v-rize-home-llc/,Prior art for the Star Seeds case,"Dear Rize Home legal team,
+
+On December 15 Star Seeds filed a patent case against Rize Home in the Northern District of Ohio.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+74,,32.7,Xperi,US,us,American technology company,technology company,San Jose,unknown,https://xperi.com/,Rebecca K. Marquez,Chief Legal Officer & Corporate Secretary,https://finance.yahoo.com/quote/XPER/profile?ltr=1,(408) 321-6000,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0001690666.json,unknown,unknown,unknown,unknown,"InnoMemory, LLC v. Xperi Inc.",1:26-cv-01631,District of Delaware,2026-12-16,Unassigned Judge,35:271 Patent Infringement,"InnoMemory, LLC","Silverman, McDonald & Friedman",not read,not read,https://www.courtlistener.com/docket/75521587/innomemory-llc-v-xperi-inc/,Prior art for the InnoMemory case,"Dear Rebecca K. Marquez,
+
+On December 16 InnoMemory filed a patent case against Xperi in the District of Delaware.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+75,,32.5,Arista Networks,US,us,American technology company,computer network,Santa Clara,unknown,https://www.arista.com/,Sean Christofferson,VP & General Counsel,https://simplywall.st/stocks/pe/tech/bvl-anetus/arista-networks-shares/management,408-547-5500,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0001596532.json,unknown,unknown,unknown,unknown,"NovaCloud Licensing, LLC v. Arista Networks, Inc.",1:26-cv-01616,District of Delaware,2026-12-10,Unassigned Judge,35:271 Patent Infringement,"NovaCloud Licensing, LLC",Farnan LLP,not read,not read,https://www.courtlistener.com/docket/75496393/novacloud-licensing-llc-v-arista-networks-inc/,Prior art for the NovaCloud Licensing case,"Dear Sean Christofferson,
+
+On December 10 NovaCloud Licensing filed a patent case against Arista Networks in the District of Delaware.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+76,,32.5,Frost Bank,US,us,Texas-chartered bank based in San Antonio,"financial sector, economics of banking, financial services",San Antonio,unknown,https://www.frostbank.com/,Coolidge E. Rhodes Jr.,"Group EVP, General Counsel and Corporate Secretary",https://www.frostbank.com/leadership/ce-rhodes,210-220-4011,Number on file with the SEC,https://data.sec.gov/submissions/CIK0000039263.json,unknown,unknown,unknown,unknown,Intercurrency Software LLC v. Frost Bank,2:26-cv-01141,Eastern District of Texas,2026-12-11,James Rodney Gilstrap,35:271 Patent Infringement,Intercurrency Software LLC,Garteiser Honea PLLC,not read,not read,https://www.courtlistener.com/docket/75500796/intercurrency-software-llc-v-frost-bank/,Prior art for the Intercurrency Software case,"Dear Coolidge E. Rhodes Jr.,
+
+On December 11 Intercurrency Software filed a patent case against Frost Bank in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+77,,32.5,Regions Bank,US,us,American bank holding company,"financial services, economics of banking, financial sector",Birmingham,unknown,https://www.regions.com/,Tara Plimpton,General Counsel,https://www.businesswire.com/news/home/20200317005777/en/Regions-Announces-Fournier-J.-Boots-Gale-III-will-Move-to-Senior-Advisory-Role-Tara-A.-Plimpton-named-General-Counsel,800-734-4667,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0001281761.json,unknown,unknown,unknown,Source is from 2020. Confirm the role.,Intercurrency Software LLC v. Regions Bank,2:26-cv-01139,Eastern District of Texas,2026-12-11,James Rodney Gilstrap,35:271 Patent Infringement,Intercurrency Software LLC,Garteiser Honea PLLC,not read,not read,https://www.courtlistener.com/docket/75500428/intercurrency-software-llc-v-regions-bank/,Prior art for the Intercurrency Software case,"Dear Tara Plimpton,
+
+On December 11 Intercurrency Software filed a patent case against Regions Bank in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+78,,32.5,Voltage,US,us,unknown,unknown,unknown,unknown,unknown,Li Wang,CEO,https://www.crunchbase.com/organization/voltage-energy,unknown,unknown,unknown,unknown,unknown,unknown,From one third-party directory. No legal lead is named in public sources.,"SHOALS TECHNOLOGIES GROUP, LLC v. VOLTAGE, LLC",1:26-cv-01463,Middle District of North Carolina,2026-12-11,unknown,15:1126 Patent Infringement,"Shoals Technologies Group, LLC","Troutman Pepper Locke LLP; Proskauer Rose LLP; Reichman Jorgensen Lehman & Feldberg LLP; Williams Mullen PC; Williams Mullen; Cleary Gottlieb Steen & Hamilton LLP; White & Case LLP; White and Case LLP; Orrick, Herrington & Sutcliffe LLP; Law Office of F. Bryan Brice, JR.",not read,not read,https://www.courtlistener.com/docket/75500856/shoals-technologies-group-llc-v-voltage-llc/,Prior art for the Shoals Technologies Group case,"Dear Li Wang,
+
+On December 11 Shoals Technologies Group filed a patent case against Voltage in the Middle District of North Carolina.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+79,,32.4,Deciphera,US,us,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,+1 781 209 6400,"Headquarters, Waltham",https://www.deciphera.com/contact-us,media@deciphera.com,Press office,https://www.deciphera.com/contact-us,The company page that named a General Counsel is gone.,"HMI Medical Innovations, LLC v. Deciphera Pharmaceuticals, LLC",1:26-cv-01598,District of Delaware,2026-12-08,Unassigned Judge,35:1 Patent Infringement,"HMI Medical Innovations, LLC","Young, Conaway, Stargatt & Taylor LLP",not read,not read,https://www.courtlistener.com/docket/75458783/hmi-medical-innovations-llc-v-deciphera-pharmaceuticals-llc/,Prior art for the HMI Medical Innovations case,"Dear Deciphera legal team,
+
+On December 8 HMI Medical Innovations filed a patent case against Deciphera in the District of Delaware.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+80,,32.4,OpenBCI,US,us,open-source brain-computer interface platform,unknown,unknown,unknown,http://openbci.com/,Conor Russomanno,Co-founder and CEO,https://theorg.com/org/openbci/org-chart/conor-russomanno,unknown,unknown,unknown,unknown,unknown,unknown,No legal lead is named in public sources.,"Genesis Growth Tech LLC v. OpenBCl, Inc.",1:26-cv-01596,District of Delaware,2026-12-08,Colm Felix Connolly,35:271 Patent Infringement,Genesis Growth Tech LLC,"Silverman, McDonald & Friedman",not read,not read,https://www.courtlistener.com/docket/75454450/genesis-growth-tech-llc-v-openbcl-inc/,Prior art for the Genesis Growth Tech case,"Dear Conor Russomanno,
+
+On December 8 Genesis Growth Tech filed a patent case against OpenBCI in the District of Delaware.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+81,,32.4,Tractor Supply,US,us,American retail chain,retail,Brentwood,unknown,http://www.tractorsupply.com/,Amy Dahl,"SVP, General Counsel and Corporate Secretary",https://corporate.tractorsupply.com/company-overview/leadership/Amy-Dahl/default.aspx,6154404600,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0000916365.json,unknown,unknown,unknown,In the role since August 2026.,Miller Manufacturing Company v. Tractor Supply Company,0:26-cv-05169,District of Minnesota,2026-12-09,Jerry W. Blackwell,35:271 Patent Infringement,Miller Manufacturing Company,Taft Stettinius & Hollister LLP; Litigation,not read,not read,https://www.courtlistener.com/docket/75478213/miller-manufacturing-company-v-tractor-supply-company/,Prior art for the Miller Manufacturing case,"Dear Amy Dahl,
+
+On December 9 Miller Manufacturing filed a patent case against Tractor Supply in the District of Minnesota.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+82,,32.4,Viance,US,us,unknown,unknown,unknown,unknown,unknown,John Hussa,President,https://www.treatedwood.com/management,+1 800 421 8661,Main number,https://treatedwood.com/contact-us,unknown,unknown,unknown,No legal lead is named in public sources.,"Koppers Performance Chemicals Inc. v. Viance, LLC",1:26-cv-01601,District of Delaware,2026-12-08,Unassigned Judge,35:271 Patent Infringement,Koppers Performance Chemicals Inc.,Reed Smith LLP; Corporation Litigation,not read,not read,https://www.courtlistener.com/docket/75477278/koppers-performance-chemicals-inc-v-viance-llc/,Prior art for the Koppers Performance Chemicals case,"Dear John Hussa,
+
+On December 8 Koppers Performance Chemicals filed a patent case against Viance in the District of Delaware.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+83,,32.3,Sagent Pharmaceuticals,US,us,unknown,unknown,unknown,unknown,unknown,Vishy Chebrol,CEO,https://insights.citeline.com/GB153734/Sagent-Makes-Aggressive-Moves-In-A-Challenging-US-Injectables-Market/,+1 847 908 1600,"Headquarters, Schaumburg",https://www.sagentpharma.com/contact,unknown,unknown,unknown,No legal lead is named in public sources.,Nivagen Pharmaceuticals LLC v. Sagent Pharmaceuticals,1:26-cv-01593,District of Delaware,2026-12-07,Gregory B. Williams,35:271 Patent Infringement,Nivagen Pharmaceuticals LLC,Polsinelli PC,not read,not read,https://www.courtlistener.com/docket/75392421/nivagen-pharmaceuticals-llc-v-sagent-pharmaceuticals/,Prior art for the Nivagen Pharmaceuticals case,"Dear Vishy Chebrol,
+
+On December 7 Nivagen Pharmaceuticals filed a patent case against Sagent Pharmaceuticals in the District of Delaware.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+84,,32.2,Cresta,US,us,unknown,unknown,unknown,unknown,unknown,unknown,General Counsel,unknown,+1 844 472 7729,Number in the privacy policy,https://cresta.com/legal/privacy-policy,cresta-privacy@cresta.ai,Privacy contact,https://cresta.com/legal/privacy-policy,unknown,"XSELL Technologies, Inc. v. Cresta Intelligence Inc.",1:26-cv-01575,District of Delaware,2026-12-03,Unassigned Judge,35:271 Patent Infringement,"XSELL Technologies, Inc.",Potter Anderson & Corroon LLP,not read,not read,https://www.courtlistener.com/docket/75328393/xsell-technologies-inc-v-cresta-intelligence-inc/,Prior art for the XSELL Technologies case,"Dear Cresta legal team,
+
+On December 3 XSELL Technologies filed a patent case against Cresta in the District of Delaware.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+85,,32.2,Zimmer Biomet,US,us,medical device company,biomedical engineering,Warsaw,unknown,http://www.zimmer.com/,Chad Phipps,"SVP, Chief Legal and Corporate Affairs Officer",https://chambers.com/lawyer/chad-f-phipps-global-2:326515,5742676131,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0001136869.json,unknown,unknown,unknown,unknown,"LifeNet Health v. Zimmer US, Inc.",1:26-cv-01584,District of Delaware,2026-12-04,Unassigned Judge,35:1 Patent Infringement,LifeNet Health,Connolly Gallagher LLP,not read,not read,https://www.courtlistener.com/docket/75383973/lifenet-health-v-zimmer-us-inc/,Prior art for the LifeNet Health case,"Dear Chad Phipps,
+
+On December 4 LifeNet Health filed a patent case against Zimmer Biomet in the District of Delaware.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+86,,32.1,Enseo,US,us,unknown,unknown,unknown,unknown,unknown,Helen Jenkins,Chief Legal Officer,https://dallasinnovates.com/hospitality-tech-co-enseo-announces-3-c%E2%80%91suite-moves/,+1 972 234 2513,"Headquarters, Plano",https://www.cbinsights.com/company/enseo,unknown,unknown,unknown,unknown,"Videotex LLC v. Enseo, LLC",4:26-cv-01804,Eastern District of Texas,2026-11-30,Amos Louis Mazzant III,35:271 Patent Infringement,Videotex LLC,Rabicoff Law LLC,not read,not read,https://www.courtlistener.com/docket/75242659/videotex-llc-v-enseo-llc/,Prior art for the Videotex case,"Dear Helen Jenkins,
+
+On November 30 Videotex filed a patent case against Enseo in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+87,,32.1,JUUL Labs,US,us,American electronic cigarette manufacturer,unknown,San Francisco,unknown,https://www.juul.com/,Tyler Mace,Chief Legal Officer,https://www.unifygtm.com/insights/executives/juul-ceo,unknown,unknown,unknown,unknown,unknown,unknown,From one third-party directory. Confirm first.,"Altria Client Services LLC v. JUUL Labs, Inc.",2:26-cv-01073,Eastern District of Texas,2026-11-30,James Rodney Gilstrap,35:271 Patent Infringement,Altria Client Services LLC,Fish & Richardson - Houston; Gillam and Smith LLP,not read,not read,https://www.courtlistener.com/docket/75241997/altria-client-services-llc-v-juul-labs-inc/,Prior art for the Altria Client Services case,"Dear Tyler Mace,
+
+On November 30 Altria Client Services filed a patent case against JUUL Labs in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+88,,31.9,Temu (Whaleco),US,us,Chinese online marketplace owned by PDD Holdings,e-commerce,unknown,unknown,https://www.temu.com/,unknown,General Counsel,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,"Luster Leaf Products, Inc. v. Whaleco, Inc.",3:26-cv-02067,District of Connecticut,2026-11-27,unknown,35:271 Patent Infringement,"Luster Leaf Products, Inc.,",Anthony H. Handal,not read,not read,https://www.courtlistener.com/docket/75181413/luster-leaf-products-inc-v-whaleco-inc/,Prior art for the Luster Leaf Products case,"Dear Temu (Whaleco) legal team,
+
+On November 27 Luster Leaf Products filed a patent case against Temu (Whaleco) in the District of Connecticut.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+89,,31.8,Dropbox,US,us,cloud storage and file synchronization service,cloud storage,unknown,unknown,https://www.dropbox.com,William Yoon,Chief Legal Officer,https://www.dropbox.com/about,+1 415 930 7766,Number in the 2026 annual report,https://www.boardroomalpha.com/sec/dbx-10-k-2026-02-20-0001467623-26-000008,unknown,unknown,unknown,unknown,"Motion Offense, LLC v. Dropbox, Inc.",6:26-cv-00744,Western District of Texas,2026-11-25,unknown,35:100 Patent Infringement,"Motion Offense, LLC",Devlin Law Firm LLC,not read,not read,https://www.courtlistener.com/docket/75177430/motion-offense-llc-v-dropbox-inc/,Prior art for the Motion Offense case,"Dear William Yoon,
+
+On November 25 Motion Offense filed a patent case against Dropbox in the Western District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+90,,31.8,GE Appliances (Haier),US,us,"brand of appliance, now owned by Haier",industrial manufacturing,Louisville,unknown,unknown,Lalania Gilkey-Johnson,"General Counsel, Corporate Secretary and Chief Compliance Officer",https://www.event.law.com/corpcounsel-WIPL/speaker/2297873/lalania-gilkey-johnson,+1 800 626 2005,Customer line,https://www.geappliances.com/ge/service-and-support/contact.htm,unknown,unknown,unknown,unknown,"Encryptawave Technologies LLC v. Haier US Appliance Solutions, Inc.",3:26-cv-04158,Northern District of Texas,2026-11-25,Brantley David Starr,35:271 Patent Infringement,Encryptawave Technologies LLC,"Ni, Wang & Massand, PLLC; Direction IP Law",not read,not read,https://www.courtlistener.com/docket/75178640/encryptawave-technologies-llc-v-haier-us-appliance-solutions-inc/,Prior art for the Encryptawave Technologies case,"Dear Lalania Gilkey-Johnson,
+
+On November 25 Encryptawave Technologies filed a patent case against GE Appliances (Haier) in the Northern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+91,,31.8,Redfin,US,us,American real estate brokerage,unknown,Seattle,unknown,https://www.redfin.com,Alessio Sanfilippo,CEO,https://www.inman.com/2026/08/31/former-meta-executive-redfin-ceo/,(206) 576-8610,"Company number, SEC filing",https://data.sec.gov/submissions/CIK0001382821.json,unknown,unknown,unknown,No legal lead is named in public sources. Owned by Rocket Companies.,PanoVision LLC v. Redfin Corporation,7:26-cv-00462,Western District of Texas,2026-11-24,Walter David Counts III,35:271 Patent Infringement,PanoVision LLC,Rabicoff Law LLC,not read,not read,https://www.courtlistener.com/docket/75168845/panovision-llc-v-redfin-corporation/,Prior art for the PanoVision case,"Dear Alessio Sanfilippo,
+
+On November 24 PanoVision filed a patent case against Redfin in the Western District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+92,,31.4,Medline,US,us,American medical supply manufacturer and distributor,medical equipment,Mundelein,unknown,https://www.medline.com/,Alex Liberman,Chief Legal Officer,https://quadrangle.michigan.law.umich.edu/issues/summer-2025/house-medline-much-more-counseling-and-dispute-resolution,+1 847 949 5500,"Headquarters, Northfield",https://www.medline.com/contact-us/,unknown,unknown,unknown,unknown,"Molnlycke Health Care AB v. Medline Industries, LP",2:26-cv-13300,Central District of California,2026-11-13,unknown,35:271 Patent Infringement,Molnlycke Health Care AB,Vinson and Elkins LLP; Vinson and Elkins,not read,not read,https://www.courtlistener.com/docket/75118824/molnlycke-health-care-ab-v-medline-industries-lp/,Prior art for the Molnlycke Health Care case,"Dear Alex Liberman,
+
+On November 13 Molnlycke Health Care filed a patent case against Medline in the Central District of California.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+93,,29.8,Anghami,AE,other,music streaming service,unknown,Abu Dhabi,120 (2023) employees,https://www.anghami.com/,Lama Saad,Director of Legal,https://simplywall.st/stocks/us/media/nasdaq-angh/anghami/management,097144584251,Number on file with the SEC,https://data.sec.gov/submissions/CIK0001871983.json,IR@anghami.com,Investor relations,https://www.anghami.com/investors,unknown,Muvox LLC v. Anghami Inc.,2:26-cv-01112,Eastern District of Texas,2026-12-07,James Rodney Gilstrap,35:271 Patent Infringement,Muvox LLC,Rabicoff Law LLC,not read,not read,https://www.courtlistener.com/docket/75396979/muvox-llc-v-anghami-inc/,Prior art for the Muvox case,"Dear Lama Saad,
+
+On December 7 Muvox filed a patent case against Anghami in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+94,,28.9,CASETiFY,HK,other,phone accessories brand,unknown,unknown,unknown,https://www.casetify.com,unknown,Legal Director,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,PopSockets LLC v. Casetagram Limited d/b/a CASETiFY,2:26-cv-01171,Eastern District of Texas,2026-12-21,unknown,35:271 Patent Infringement,PopSockets LLC,Miller Fair Henry PLLC,not read,not read,https://www.courtlistener.com/docket/75556524/popsockets-llc-v-casetagram-limited-dba-casetify/,Prior art for the PopSockets case,"Dear CASETiFY legal team,
+
+On December 21 PopSockets filed a patent case against CASETiFY in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+95,,28.9,Leedarson,CN,other,unknown,unknown,unknown,unknown,unknown,unknown,Legal Director,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,Signify North America Corporation v. Leedarson IoT Technology Inc.,2:26-cv-01164,Eastern District of Texas,2026-12-21,James Rodney Gilstrap,35:271 Patent Infringement,Signify Holding B.V.; Signify North America Corporation,Alston & Bird; Alston & Bird LLP - Washington; Alston & Bird LLP,not read,not read,https://www.courtlistener.com/docket/75553651/signify-north-america-corporation-v-leedarson-iot-technology-inc/,Prior art for the Signify Holding case,"Dear Leedarson legal team,
+
+On December 21 Signify Holding filed a patent case against Leedarson in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+96,,28.9,NVC International,CN,other,unknown,unknown,unknown,unknown,unknown,Sarah Kwok Siu Ying,Company Secretary,https://ca.marketscreener.com/quote/stock/NVC-LIGH-6548934/news/NVC-International-Holdings-Limited-Announces-Management-Changes-41620412/,+852 2375 1296,"Office, Hong Kong",https://nvc-international.com/,hello@nvc-international.com,General,https://nvc-international.com/,Appointed in 2022. Confirm the role.,Signify North America Corporation v. NVC International Holdings Ltd.,2:26-cv-01167,Eastern District of Texas,2026-12-21,unknown,35:271 Patent Infringement,Signify North America Corporation; Signify Holding B.V.,Alston & Bird LLP - Washington; Alston & Bird; Alston & Bird LLP,not read,not read,https://www.courtlistener.com/docket/75554855/signify-north-america-corporation-v-nvc-international-holdings-ltd/,Prior art for the Signify North America case,"Dear Sarah Kwok Siu Ying,
+
+On December 21 Signify North America filed a patent case against NVC International in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+97,,28.7,Advantech,TW,other,Taiwanese computer hardware company,computer hardware industry,Taipei,unknown,http://www.advantech.com/,Eric Chen,President of General Management,https://advcloudfiles.advantech.com/investor/Shareholder-Annual-Report/115/1-en.pdf,+886 2 7732 3399,Spokesperson line,https://advcloudfiles.advantech.com/investor/Shareholder-Annual-Report/115/1-en.pdf,IR@advantech.com.tw,Investor relations,https://advcloudfiles.advantech.com/investor/Shareholder-Annual-Report/115/1-en.pdf,No legal lead is named in public sources.,Encryptawave Technologies LLC v. Advantech Corporation,1:26-cv-15612,Northern District of Illinois,2026-12-15,Mary M Rowland,35:271 Patent Infringement,Encryptawave Technologies LLC,Direction IP Law,not read,not read,https://www.courtlistener.com/docket/75514287/encryptawave-technologies-llc-v-advantech-corporation/,Prior art for the Encryptawave Technologies case,"Dear Eric Chen,
+
+On December 15 Encryptawave Technologies filed a patent case against Advantech in the Northern District of Illinois.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+98,,28.5,Kick,AU,other,Australian livestreaming site,unknown,unknown,unknown,https://kick.com,Ed Craven,CEO,https://www.quantumrun.com/consulting/who-owns-kick/,unknown,unknown,unknown,support@kick.com,Support,https://ag.ny.gov/sites/default/files/social-media-policy-report/2026-q1q2-kick-streaming-pty-ltd-policy-1.pdf,No legal lead is named in public sources.,Culminate LLC v. Kick Streaming Pty Ltd,2:26-cv-01130,Eastern District of Texas,2026-12-10,James Rodney Gilstrap,35:271 Patent Infringement,Culminate LLC,Rabicoff Law LLC,not read,not read,https://www.courtlistener.com/docket/75493039/culminate-llc-v-kick-streaming-pty-ltd/,Prior art for the Culminate case,"Dear Ed Craven,
+
+On December 10 Culminate filed a patent case against Kick in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+99,,28.5,Kioxia,JP,other,Japanese computer memory manufacturer,semiconductor industry,Tokyo,unknown,https://www.kioxia.com,Kohei Kodama,"Managing Executive Officer, Chief Legal Officer",https://www.kioxia-holdings.com/en-jp/news/2026/20261125-1.html,+1 408 526 2700,"Kioxia America, San Jose",https://www.businesswire.com/news/home/20191015005086/en/Company-Profile-KIOXIA-America,unknown,unknown,unknown,"In the role since December 1, 2026.",MonolithIC 3D Inc. v. Kioxia Holdings Corporation,2:26-cv-01128,Eastern District of Texas,2026-12-10,James Rodney Gilstrap,35:271 Patent Infringement,MonolithIC 3D Inc.,"Fabricant, Rubino & Lambrianakos LLP",not read,not read,https://www.courtlistener.com/docket/75490696/monolithic-3d-inc-v-kioxia-holdings-corporation/,Prior art for the MonolithIC 3D case,"Dear Kohei Kodama,
+
+On December 10 MonolithIC 3D filed a patent case against Kioxia in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
+100,,28.5,Webkul,IN,other,unknown,unknown,unknown,unknown,unknown,Vinay Yadav,CEO,https://m.indiamart.com/webkul-software/aboutus.html,+91 98702 84067,"Head office, Noida",https://www.webkul.com/contacts,unknown,unknown,unknown,No legal lead is named in public sources.,Culminate LLC v. Webkul Software Pvt. Ltd.,2:26-cv-01131,Eastern District of Texas,2026-12-10,James Rodney Gilstrap,35:271 Patent Infringement,Culminate LLC,Rabicoff Law LLC,not read,not read,https://www.courtlistener.com/docket/75493349/culminate-llc-v-webkul-software-pvt-ltd/,Prior art for the Culminate case,"Dear Vinay Yadav,
+
+On December 10 Culminate filed a patent case against Webkul in the Eastern District of Texas.
+
+Stilta's agents search patents, papers and archived product pages for prior art, and link every finding to its source so your team can check it.
+
+Would you pick one claim as a test, and tell us up front what a useful result would have to show?"
